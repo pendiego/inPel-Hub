@@ -1,0 +1,56 @@
+#578 FRAME "07 Ideia enviada"  390x844  at(2700,0)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {var:cor/fundo}  clip
+  #585 FRAME "status-bar"  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
+    #586 TEXT "9:41"  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="9:41"
+    #587 FRAME "sp"  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #588 FRAME "sistema"  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #589 ICON ic_signal_cellular_alt.xml  18x18  tint=#111111
+      #591 ICON ic_wifi.xml  18x18  tint=#111111
+      #593 ICON ic_battery_full.xml  18x18  tint=#111111
+  #595 FRAME "app-bar"  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r4 b0 l12] main=min cross=center  clip
+    #596 FRAME "logo"  138x32  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #597 FRAME "logo-marca"  32x32  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=IMAGE(logo_marca.png)  clip
+      #598 FRAME "nome"  98x26  size[hug/hug]  layout=horizontal gap=5 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #599 TEXT "inPel"  51x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {var:cor/texto}  text="inPel"
+        #600 TEXT "Hub"  42x26  size[hug/hug]  font=Poppins Bold 20/26  color=#0000FE {var:cor/primaria}  text="Hub"
+    #601 FRAME "sp"  188x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #602 FRAME "btn/perfil"  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> navigate 1677 "10 Perfil" [push left]
+      #603 FRAME "avatar"  36x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {var:cor/primaria-suave}  radius=18  clip
+        #604 TEXT "DR"  18x20  size[hug/hug]  font=Inter Bold 13/20  color=#111111 {var:cor/texto}  text="DR"
+  #605 FRAME "conteudo"  390x646  size[fill/fill]  layout=vertical gap=16 pad[t8 r16 b16 l16] main=min cross=min  clip
+    #606 FRAME "topo"  358x296  size[fill/hug]  layout=vertical gap=12 pad[t24 r0 b8 l0] main=min cross=center  clip
+      #607 FRAME "selo"  96x96  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E4F7DF {var:cor/verde-suave}  radius=48  clip
+        #608 ICON ic_check_3.xml  48x48  tint=#0F5A00
+      #610 FRAME "gap"  358x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #611 TEXT "Ideia enviada"  358x32  size[fill/hug]  font=Poppins Bold 28/32  color=#111111 {var:cor/texto}  align=center  autoresize=height  text="Ideia enviada"
+      #612 TEXT "Obrigado! Sua ideia já aparece em Ideias da cidade para as pesso"  358x96  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  align=center  autoresize=height  text="Obrigado! Sua ideia já aparece em Ideias da cidade para as pessoas curtirem e comentarem. A resposta da equipe chega pelo seu WhatsApp."
+    #613 FRAME "resumo"  358x170  size[fill/hug]  layout=vertical gap=8 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  stroke=#E6E6EE {var:cor/borda-cartao} w1   radius=20  dropShadow(#111111@0.039 off[0.0, 1.0] blur2 spread0)  dropShadow(#111111@0.051 off[0.0, 6.0] blur16 spread0)  clip
+      #614 TEXT "Sua ideia"  324x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Sua ideia"
+      #615 TEXT "Visitas de escolas públicas ao Parque Tecnológico e às startups,"  324x72  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Visitas de escolas públicas ao Parque Tecnológico e às startups, para os alunos verem a inovação de perto."
+      #616 FRAME "meta"  324x24  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
+        #617 ICON ic_location_on.xml  20x20  tint=#4A4A57
+        #619 TEXT "Três Vendas"  296x24  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  autoresize=height  text="Três Vendas"
+    #620 FRAME "espaco"  358x0  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #621 FRAME "acoes"  358x116  size[fill/hug]  layout=vertical gap=12 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #622 FRAME "btn/ver-ideias"  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {var:cor/primaria}  radius=12  clip  ON onClick -> navigate 650 "08 Ideias da cidade" [dissolve ]
+        #623 ICON ic_forum.xml  20x20  tint=#FFFFFF
+        #625 TEXT "Ver ideias da cidade"  156x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {var:cor/sobre-primaria}  text="Ver ideias da cidade"
+      #626 FRAME "btn/propor-outra"  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#0000FE {var:cor/primaria} w1.5 inside  radius=12  clip  ON onClick -> navigate 515 "06 Propor ideia" [dissolve ]
+        #627 ICON ic_lightbulb_2.xml  20x20  tint=#0000FE
+        #629 TEXT "Propor outra ideia"  138x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {var:cor/primaria}  text="Propor outra ideia"
+  #630 FRAME "tab-bar"  390x98  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  radius=['24', '24', '0', '0']  dropShadow(#111111@0.059 off[0.0, -1.0] blur0 spread0)  dropShadow(#111111@0.059 off[0.0, -8.0] blur24 spread0)  clip
+    #631 FRAME "abas"  390x74  size[fill/hug]  layout=horizontal gap=0 pad[t0 r8 b0 l8] main=min cross=min  clip
+      #632 FRAME "tab/Agenda"  124.667x74  size[fill/hug]  layout=vertical gap=4 pad[t10 r0 b8 l0] main=min cross=center  clip  ON onClick -> navigate 6 "01 Agenda aberta" [dissolve ]
+        #633 FRAME "indicador"  64x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+          #634 ICON ic_calendar_month_3.xml  24x24  tint=#4A4A57
+        #636 TEXT "Agenda"  48x16  size[hug/hug]  font=Inter Medium 13/16  color=#4A4A57 {var:cor/suave}  text="Agenda"
+      #637 FRAME "tab/Resultados"  124.667x74  size[fill/hug]  layout=vertical gap=4 pad[t10 r0 b8 l0] main=min cross=center  clip  ON onClick -> navigate 412 "05 Resultados" [dissolve ]
+        #638 FRAME "indicador"  64x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+          #639 ICON ic_monitoring.xml  24x24  tint=#4A4A57
+        #641 TEXT "Resultados"  68x16  size[hug/hug]  font=Inter Medium 13/16  color=#4A4A57 {var:cor/suave}  text="Resultados"
+      #642 FRAME "tab/Ideias"  124.667x74  size[fill/hug]  layout=vertical gap=4 pad[t10 r0 b8 l0] main=min cross=center  clip
+        #643 FRAME "indicador"  64x36  clip
+          #644 VECTOR ic_shard_ideias.xml 57.2511x32.0925 fill=#FF0188 at(2.91765,2.51006)
+          #645 ICON ic_lightbulb_3.xml  24x24  tint=#FFFFFF
+        #647 TEXT "Ideias"  38x16  size[hug/hug]  font=Inter Bold 13/16  color=#111111 {var:cor/texto}  text="Ideias"
+    #648 FRAME "home-indicator"  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+      #649 FRAME "barra"  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {var:cor/texto}  radius=3  clip

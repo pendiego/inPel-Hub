@@ -1,0 +1,3 @@
+28 texts on screen; issues:
+  none
+design texts not on screen: ['9:41', 'Tamanho do texto', 'Grande', 'Sem cadastro: seus dados ficam', 'Quer usar em outro aparelho? C', 'Salvar em outro aparelho']

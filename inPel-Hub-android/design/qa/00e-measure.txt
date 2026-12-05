@@ -1,0 +1,5 @@
+8 texts on screen; issues:
+?? '482' dev=[31.1, 306.2, 358.9, 362.2]
+'Confirmar e entrar'               design=(138,730,143x24) dev=(138,382,141x24) dx=+1 dy=-348 dh=+0
+'Usamos seu número só para entr'   design=(37,784,340x20) dev=(42,436,331x20) dx=+5 dy=-348 dh=+0
+design texts not on screen: ['9:41', 'Reenviar código em 0:45']

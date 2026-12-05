@@ -1,0 +1,4 @@
+22 texts on screen; issues:
+'Você curtiu · 48'                 design=(118,391,123x24) dev=(79,392,122x24) dx=-40 dy=+1 dh=+0
+?? 'Boa! Da pra chamar a Hut8 e outras empre' dev=[62.1, 547.1, 374.1, 595.5]
+design texts not on screen: ['9:41', 'Boa! Dá pra chamar a Hut8 e ou', 'Curtir · 9', 'PS', 'Paulo Souza', 'Podia ter ônibus saindo dos ba', 'Curtir · 6', 'LM', 'Lúcia Moraes', '· há 3 h', 'Apoio! E depois mostrar o que ', 'Curtir · 2', 'Comentário publicado.']

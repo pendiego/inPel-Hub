@@ -1,0 +1,4 @@
+15 texts on screen; issues:
+'0/500'                            design=(16,304,358x16) dev=(337,304,38x16) dx=+321 dy=+0 dh=+0
+'Não preciso'                      design=(246,480,87x20) dev=(244,481,86x20) dx=-2 dy=+1 dh=+0
+design texts not on screen: ['9:41']

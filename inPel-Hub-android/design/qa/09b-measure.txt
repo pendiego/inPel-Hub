@@ -1,0 +1,21 @@
+27 texts on screen; issues:
+'Ideia'                            design=(48,59,326x26) dev=(56,59,50x26) dx=+8 dy=+0 dh=+0
+'Curtir · 47'                      design=(141,391,78x24) dev=(80,392,76x24) dx=-61 dy=+1 dh=+0
+'Comentários (12)'                 design=(16,476,310x24) dev=(16,467,146x24) dx=-0 dy=-9 dh=+0
+'Regras'                           design=(326,478,48x20) dev=(328,469,47x20) dx=+2 dy=-9 dh=+0
+'RC'                               design=(24,530,19x20) dev=(25,511,18x20) dx=+0 dy=-19 dh=+0
+'Rita Costa'                       design=(62,522,74x20) dev=(62,503,73x20) dx=+0 dy=-19 dh=+0
+'· há 1 dia'                       design=(142,522,58x20) dev=(142,503,56x20) dx=-0 dy=-19 dh=+0
+'Eu iria! Nunca entrei no Parqu'   design=(62,546,312x48) dev=(62,527,312x48) dx=+0 dy=-19 dh=+0
+'Curtir · 9'                       design=(84,606,60x20) dev=(84,580,58x20) dx=+0 dy=-26 dh=+0
+'Responder'                        design=(164,606,74x20) dev=(162,580,72x20) dx=-2 dy=-26 dh=+0
+'PS'                               design=(26,654,17x20) dev=(26,620,17x20) dx=+0 dy=-34 dh=+0
+'Paulo Souza'                      design=(62,646,90x20) dev=(62,612,88x20) dx=+0 dy=-34 dh=+0
+'· há 1 dia'                       design=(158,646,58x20) dev=(157,612,56x20) dx=-1 dy=-34 dh=+0
+'Podia ter ônibus saindo dos ba'   design=(62,670,312x48) dev=(62,636,312x48) dx=+0 dy=-34 dh=+0
+'Curtir · 6'                       design=(84,730,60x20) dev=(84,688,58x20) dx=+0 dy=-42 dh=+0
+'Responder'                        design=(164,730,74x20) dev=(162,688,72x20) dx=-2 dy=-42 dh=+0
+'LM'                               design=(24,778,20x20) dev=(24,728,20x4) dx=+0 dy=-50 dh=-16
+'Lúcia Moraes'                     design=(62,770,98x20) dev=(62,720,96x12) dx=+0 dy=-50 dh=-8
+'· há 3 h'                         design=(166,770,49x20) dev=(165,720,48x12) dx=-1 dy=-50 dh=-8
+design texts not on screen: ['9:41', 'Apoio! E depois mostrar o que ', 'Curtir · 2']

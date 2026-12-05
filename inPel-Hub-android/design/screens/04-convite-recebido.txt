@@ -1,0 +1,59 @@
+#335 FRAME "04 Convite recebido"  390x844  at(1350,0)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {var:cor/fundo}  clip
+  #342 FRAME "status-bar"  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
+    #343 TEXT "9:41"  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="9:41"
+    #344 FRAME "sp"  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #345 FRAME "sistema"  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #346 ICON ic_signal_cellular_alt.xml  18x18  tint=#111111
+      #348 ICON ic_wifi.xml  18x18  tint=#111111
+      #350 ICON ic_battery_full.xml  18x18  tint=#111111
+  #352 FRAME "app-bar"  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l12] main=min cross=center  clip
+    #353 FRAME "logo"  138x32  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #354 FRAME "logo-marca"  32x32  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=IMAGE(logo_marca.png)  clip
+      #355 FRAME "nome"  98x26  size[hug/hug]  layout=horizontal gap=5 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #356 TEXT "inPel"  51x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {var:cor/texto}  text="inPel"
+        #357 TEXT "Hub"  42x26  size[hug/hug]  font=Poppins Bold 20/26  color=#0000FE {var:cor/primaria}  text="Hub"
+    #358 FRAME "sp"  240x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+  #359 FRAME "conteudo"  390x744  size[fill/fill]  layout=vertical gap=16 pad[t8 r16 b16 l16] main=min cross=min  clip
+    #360 FRAME "titulo"  358x92  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #361 FRAME "eyebrow"  79x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center  clip
+        #362 ICON ic_mail.xml  20x20  tint=#4A4A57
+        #364 TEXT "Convite"  53x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {var:cor/suave}  text="Convite"
+      #365 TEXT "Diego te convidou para um evento aberto"  358x64  size[fill/hug]  font=Poppins Bold 28/32  ls={'unit': 'percent', 'value': -1.0}  color=#111111 {var:cor/texto}  autoresize=height  text="Diego te convidou para um evento aberto"
+    #366 FRAME "cartao/evento-3"  358x294  size[fill/hug]  layout=vertical gap=16 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  stroke=#E6E6EE {var:cor/borda-cartao} w1   radius=20  dropShadow(#111111@0.039 off[0.0, 1.0] blur2 spread0)  dropShadow(#111111@0.051 off[0.0, 6.0] blur16 spread0)  clip
+      #367 FRAME "cabecalho"  324x88  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #368 FRAME "data"  60x76  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {var:cor/primaria-suave}  radius=8  clip
+          #369 TEXT "DEZ"  27x16  size[hug/hug]  font=Inter Semi Bold 13/16  ls={'unit': 'percent', 'value': 4.0}  color=#4A4A57 {var:cor/suave}  text="DEZ"
+          #370 TEXT "10"  27x30  size[hug/hug]  font=Poppins Bold 26/30  color=#0000FE {var:cor/primaria}  text="10"
+          #371 TEXT "QUI"  25x16  size[hug/hug]  font=Inter Semi Bold 13/16  ls={'unit': 'percent', 'value': 4.0}  color=#4A4A57 {var:cor/suave}  text="QUI"
+        #372 FRAME "info"  252x88  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+          #373 FRAME "tags"  101x28  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
+            #374 FRAME "tipo"  101x28  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r12 b0 l10] main=min cross=center  fill=#FFF0D4 {var:cor/laranja-suave}  radius=14  clip
+              #375 ICON ic_groups.xml  16x16  tint=#111111
+              #377 TEXT "Encontro"  57x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#111111 {var:cor/texto}  text="Encontro"
+          #378 TEXT "Café com inovação:"  252x52  size[fill/hug]  font=Poppins Bold 20/26  color=#111111 {var:cor/texto}  autoresize=height  text="Café com inovação:\no que é o inPel?"
+      #379 FRAME "metas"  324x88  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #380 FRAME "meta"  324x24  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
+          #381 ICON ic_location_on.xml  20x20  tint=#4A4A57
+          #383 TEXT "Mercado Público, Centro"  296x24  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  autoresize=height  text="Mercado Público, Centro"
+        #384 FRAME "meta"  324x24  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
+          #385 ICON ic_schedule.xml  20x20  tint=#4A4A57
+          #387 TEXT "19h às 21h"  296x24  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  autoresize=height  text="19h às 21h"
+        #388 FRAME "meta"  324x24  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
+          #389 ICON ic_group.xml  20x20  tint=#4A4A57
+          #391 TEXT "23 pessoas vão"  296x24  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  autoresize=height  text="23 pessoas vão"
+      #392 FRAME "acoes"  324x52  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #393 FRAME "btn/quero-ir-3"  132x52  layout=horizontal gap=8 pad[t0 r12 b0 l12] main=center cross=center  fill=#0000FE {var:cor/primaria}  radius=12  clip  ON onClick -> navigate 139 "02 Agenda · você vai" [dissolve ]
+          #394 ICON ic_check_2.xml  20x20  tint=#FFFFFF
+          #396 TEXT "Quero ir"  62x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {var:cor/sobre-primaria}  text="Quero ir"
+        #397 FRAME "btn/convidar-3"  180x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#0000FE {var:cor/primaria} w1.5 inside  radius=12  clip  ON onClick -> navigate 278 "03 Convidar alguém" [push left]
+          #398 ICON ic_person_add.xml  20x20  tint=#0000FE
+          #400 TEXT "Convidar alguém"  132x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {var:cor/primaria}  text="Convidar alguém"
+    #401 FRAME "garantia"  358x24  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #402 ICON ic_verified_user.xml  20x20  tint=#0F5A00
+      #404 TEXT "Entrada gratuita. Não precisa de cadastro."  330x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Entrada gratuita. Não precisa de cadastro."
+    #405 FRAME "o-que-e"  358x160  size[fill/hug]  layout=vertical gap=8 pad[t16 r16 b16 l16] main=min cross=min  fill=#E8E8FF {var:cor/primaria-suave}  radius=20  clip
+      #406 TEXT "O que é o inPel Hub?"  326x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {var:cor/texto}  autoresize=height  text="O que é o inPel Hub?"
+      #407 TEXT "O inPel reúne universidades, empresas, prefeitura e moradores pa"  326x96  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="O inPel reúne universidades, empresas, prefeitura e moradores para pensar a inovação em Pelotas. Veja a agenda e participe quando quiser."
+    #408 FRAME "btn/ver-agenda"  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#0000FE {var:cor/primaria} w1.5 inside  radius=12  clip  ON onClick -> navigate 6 "01 Agenda aberta" [dissolve ]
+      #409 ICON ic_calendar_month_2.xml  20x20  tint=#0000FE
+      #411 TEXT "Ver toda a agenda"  140x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {var:cor/primaria}  text="Ver toda a agenda"

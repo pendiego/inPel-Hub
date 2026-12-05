@@ -1,0 +1,3 @@
+13 texts on screen; issues:
+?? 'Visitas de escolas publicas ao Parque Te' dev=[32.9, 469.4, 357.1, 542.0]
+design texts not on screen: ['9:41', 'Visitas de escolas públicas ao']
