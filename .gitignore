@@ -1,5 +1,38 @@
-*.zip
+# Build e cache do Gradle / Kotlin
 .gradle/
 .kotlin/
 build/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Configuração local e segredos
 local.properties
+.env
+.env.*
+*.keystore
+*.jks
+google-services.json
+
+# Artefatos gerados
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+*.log
+hs_err_pid*
+
+# IDEs e sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Arquivos compactados
+*.zip
+
+# Material de trabalho local (prints e ícones gerados para outros documentos)
+/prints-pdf/
+/icone-app/
