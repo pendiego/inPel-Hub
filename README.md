@@ -110,8 +110,8 @@ O app **não usa servidor**. Os dados de exemplo ficam no próprio aplicativo; p
 Você precisa do **JDK 17**, do **Android SDK** (API 36) e de um aparelho ou emulador com Android 8.0 ou mais novo.
 
 ```bash
-git clone git@github.com:pendiego/inPel.git
-cd inPel/inPel-Hub-android
+git clone git@github.com:pendiego/inPel-Hub.git
+cd inPel-Hub/inPel-Hub-android
 
 ./gradlew :app:assembleDebug
 adb install -r app/build/outputs/apk/debug/app-debug.apk
@@ -124,7 +124,7 @@ Também dá para abrir a pasta `inPel-Hub-android` no Android Studio e rodar o m
 ## 🗂️ Estrutura do repositório
 
 ```text
-inPel/
+inPel-Hub/
 ├── inPel-Hub-android/        App Android (Kotlin + Compose)
 │   ├── app/src/main/java/br/ufpel/inpel/hub/
 │   │   ├── nav/              Estado do app e navegação
