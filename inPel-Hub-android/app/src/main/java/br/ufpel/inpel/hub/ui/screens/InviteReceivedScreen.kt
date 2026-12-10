@@ -25,21 +25,24 @@ import br.ufpel.inpel.hub.nav.AppState
 import br.ufpel.inpel.hub.nav.Screen
 import br.ufpel.inpel.hub.nav.Transition
 import br.ufpel.inpel.hub.ui.components.ActionButton
+import br.ufpel.inpel.hub.ui.components.AppBar
 import br.ufpel.inpel.hub.ui.components.CardContainer
 import br.ufpel.inpel.hub.ui.components.DateBadge
+import br.ufpel.inpel.hub.ui.components.EventTag
 import br.ufpel.inpel.hub.ui.components.HomeIndicatorSpacer
 import br.ufpel.inpel.hub.ui.components.InpelIcon
 import br.ufpel.inpel.hub.ui.components.MetaRow
 import br.ufpel.inpel.hub.ui.components.StatusBarSpacer
-import br.ufpel.inpel.hub.ui.components.TagPill
-import br.ufpel.inpel.hub.ui.components.AppBar
 import br.ufpel.inpel.hub.ui.theme.InpelColors
 import br.ufpel.inpel.hub.ui.theme.inter
 import br.ufpel.inpel.hub.ui.theme.poppins
 
-/** 04 Convite recebido: invitation card with RSVP actions, guarantee and what-is-inPel block. */
 @Composable
 fun InviteReceivedScreen(state: AppState) {
+    val agenda = state.agenda
+    val event = agenda.invite
+    val hosted = event.host != null
+    val inviter = state.displayName.substringBefore(' ')
     Box(Modifier.fillMaxSize().background(InpelColors.fundo)) {
         Column(Modifier.fillMaxSize()) {
             StatusBarSpacer()
@@ -57,25 +60,22 @@ fun InviteReceivedScreen(state: AppState) {
                         BasicText("Convite", style = inter(14.sp, 20.sp, FontWeight.SemiBold, InpelColors.suave))
                     }
                     BasicText(
-                        "Diego te convidou para um evento aberto",
+                        "$inviter te convidou para um evento aberto",
                         style = poppins(28.sp, 32.sp, InpelColors.texto, (-0.01).em),
                     )
                 }
                 CardContainer {
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                        DateBadge("DEZ", "10", "QUI")
+                        DateBadge(event.month, event.day, event.weekday)
                         Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                            TagPill("Encontro", R.drawable.ic_groups, InpelColors.laranjaSuave)
-                            BasicText(
-                                "Café com inovação:\no que é o inPel?",
-                                style = poppins(20.sp, 26.sp, InpelColors.texto),
-                            )
+                            EventTag(event.kind)
+                            BasicText(event.title, style = poppins(20.sp, 26.sp, InpelColors.texto))
                         }
                     }
                     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        MetaRow(R.drawable.ic_location_on, "Mercado Público, Centro")
-                        MetaRow(R.drawable.ic_schedule, "19h às 21h")
-                        MetaRow(R.drawable.ic_group, "23 pessoas vão")
+                        MetaRow(R.drawable.ic_location_on, event.place)
+                        MetaRow(R.drawable.ic_schedule, event.time)
+                        MetaRow(R.drawable.ic_group, "${agenda.attendees(event)} pessoas vão")
                     }
                     Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                         ActionButton(
@@ -85,55 +85,81 @@ fun InviteReceivedScreen(state: AppState) {
                             contentColor = InpelColors.sobrePrimaria,
                             modifier = Modifier.width(132.dp),
                             onClick = {
-                                state.goingCard1 = true
-                                state.navigate(Screen.Agenda, Transition.Dissolve)
+                                if (hosted) {
+                                    state.navigate(Screen.InviteSignIn)
+                                } else {
+                                    agenda.setGoing(event, true)
+                                    agenda.focusId = null
+                                    state.navigate(Screen.Agenda, Transition.Dissolve)
+                                }
                             },
                         )
-                        ActionButton(
-                            label = "Convidar alguém",
-                            icon = R.drawable.ic_person_add,
-                            container = InpelColors.superficie,
-                            contentColor = InpelColors.primaria,
-                            modifier = Modifier.weight(1f),
-                            border = InpelColors.primaria,
-                            hPad = 20.dp,
-                            onClick = { state.navigate(Screen.Invite) },
-                        )
+                        if (!hosted) {
+                            ActionButton(
+                                label = "Convidar alguém",
+                                icon = R.drawable.ic_person_add,
+                                container = InpelColors.superficie,
+                                contentColor = InpelColors.primaria,
+                                modifier = Modifier.weight(1f),
+                                border = InpelColors.primaria,
+                                hPad = 20.dp,
+                                onClick = { state.navigate(Screen.Invite) },
+                            )
+                        }
                     }
                 }
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-                    InpelIcon(R.drawable.ic_verified_user, 20.dp, InpelColors.verdeEscuro)
-                    BasicText(
-                        "Entrada gratuita. Não precisa de cadastro.",
-                        modifier = Modifier.weight(1f),
-                        style = inter(16.sp, 24.sp, FontWeight.Medium, InpelColors.texto),
+                GuaranteeRow()
+                WhatIsInpelBox()
+                if (!hosted) {
+                    ActionButton(
+                        label = "Ver toda a agenda",
+                        icon = R.drawable.ic_calendar_month_4,
+                        container = InpelColors.superficie,
+                        contentColor = InpelColors.primaria,
+                        modifier = Modifier.fillMaxWidth(),
+                        border = InpelColors.primaria,
+                        hPad = 20.dp,
+                        onClick = {
+                            agenda.focusId = null
+                            state.navigate(Screen.Agenda, Transition.Dissolve)
+                        },
                     )
                 }
-                Column(
-                    Modifier
-                        .fillMaxWidth()
-                        .background(InpelColors.primariaSuave, RoundedCornerShape(20.dp))
-                        .padding(16.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    BasicText("O que é o inPel Hub?", style = inter(18.sp, 24.sp, FontWeight.SemiBold, InpelColors.texto))
-                    BasicText(
-                        "O inPel reúne universidades, empresas, prefeitura e moradores para pensar a inovação em Pelotas. Veja a agenda e participe quando quiser.",
-                        style = inter(16.sp, 24.sp, FontWeight.Normal, InpelColors.texto),
-                    )
-                }
-                ActionButton(
-                    label = "Ver toda a agenda",
-                    icon = R.drawable.ic_calendar_month_2,
-                    container = InpelColors.superficie,
-                    contentColor = InpelColors.primaria,
-                    modifier = Modifier.fillMaxWidth(),
-                    border = InpelColors.primaria,
-                    hPad = 20.dp,
-                    onClick = { state.navigate(Screen.Agenda, Transition.Dissolve) },
-                )
             }
             HomeIndicatorSpacer()
         }
+    }
+}
+
+@Composable
+private fun GuaranteeRow() {
+    Row(
+        Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        InpelIcon(R.drawable.ic_verified_user, 20.dp, InpelColors.verdeEscuro)
+        BasicText(
+            "Entrada gratuita. Entre com sua conta para confirmar presença.",
+            modifier = Modifier.weight(1f),
+            style = inter(16.sp, 24.sp, FontWeight.Medium, InpelColors.texto),
+        )
+    }
+}
+
+@Composable
+private fun WhatIsInpelBox() {
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .background(InpelColors.primariaSuave, RoundedCornerShape(20.dp))
+            .padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        BasicText("O que é o inPel Hub?", style = inter(18.sp, 24.sp, FontWeight.SemiBold, InpelColors.texto))
+        BasicText(
+            "O inPel reúne universidades, empresas, prefeitura e moradores para pensar a inovação em Pelotas. Veja a agenda e participe quando quiser.",
+            style = inter(16.sp, 24.sp, FontWeight.Normal, InpelColors.texto),
+        )
     }
 }

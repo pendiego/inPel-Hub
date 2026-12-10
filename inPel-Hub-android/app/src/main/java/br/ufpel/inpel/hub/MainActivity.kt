@@ -27,7 +27,7 @@ class MainActivity : ComponentActivity() {
             // same layout and line breaks as the prototype. The user's font scale is kept.
             val width = LocalWindowInfo.current.containerSize.width
             val fontScale = LocalDensity.current.fontScale
-            CompositionLocalProvider(LocalDensity provides Density(width / 390f, fontScale)) {
+            CompositionLocalProvider(LocalDensity provides Density(width / 390f, fontScale * state.textSize.scale)) {
                 InpelApp(state)
             }
         }

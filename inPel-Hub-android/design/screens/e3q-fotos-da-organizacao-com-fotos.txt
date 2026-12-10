@@ -1,0 +1,40 @@
+#4487 FRAME 'E3q Fotos da organização (com fotos)'  390x844  at(450,5400)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #4488 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #4489 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #4490 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #4491 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #4492 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #4494 TEXT 'titulo-topo'  262x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Cadastro da organização"
+  #4776 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=12 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #4777 FRAME 'passos'  342x32  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4778 TEXT 'Passo 3 de 4 · Fotos'  342x20  size[fill/hug]  font=Inter Semi Bold 14/20  color=#0000FE {cor/primaria}  text="Passo 3 de 4 · Fotos"
+      #4779 FRAME 'progresso'  342x4  size[fill/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min
+        #4780 FRAME 'passo-1'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4781 FRAME 'passo-2'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4782 FRAME 'passo-3'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4783 FRAME 'passo-4'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+    #4784 TEXT 'Fotos da organização'  342x34  size[fill/hug]  font=Poppins Bold 28/34  color=#111111 {cor/texto}  text="Fotos da organização"
+    #4785 TEXT 'Opcional. Adicione o logo e até 5 fotos.'  342x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="Opcional. Adicione o logo e até 5 fotos. A equipe confere antes de publicar."
+    #4786 FRAME 'linha-logo'  342x88  size[fill/hug]  layout=horizontal gap=16 pad[t0 r0 b0 l0] main=min cross=center
+      #4787 FRAME 'logo'  88x88  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_logo  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  clip
+      #4788 FRAME 'textos'  238x44  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min
+        #4789 TEXT 'Logo'  238x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Logo"
+        #4790 TEXT 'JPG ou PNG, até 5 MB.'  238x18  size[fill/hug]  font=Inter Regular 13/18  color=#4A4A57 {cor/suave}  text="JPG ou PNG, até 5 MB."
+    #4795 FRAME 'rotulo'  342x24  size[fill/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center
+      #4796 TEXT 'Fotos'  45x24  size[hug/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Fotos"
+      #4797 FRAME 'sp'  275x24  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+      #4798 TEXT '5/5'  22x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="5/5"
+    #4799 FRAME 'fotos'  342x224  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min wrap
+      #4800 FRAME 'foto-1'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_1  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4804 FRAME 'foto-2'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_2  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4808 FRAME 'foto-3'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_3  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4945 FRAME 'foto-4'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_4  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4946 FRAME 'foto-5'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_2  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+    #4816 TEXT 'JPG ou PNG, até 5 MB cada. Não envie fot'  342x36  size[fill/hug]  font=Inter Regular 13/18  color=#4A4A57 {cor/suave}  text="JPG ou PNG, até 5 MB cada. Não envie fotos de pessoas sem autorização."
+    #4817 FRAME 'sp'  342x6  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #4818 FRAME 'btn/continuar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3391 "E3b Código da organização (cadastro)" [push]
+      #4819 TEXT 'Continuar'  77x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Continuar"
+    #4820 FRAME 'btn/pular'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3391 "E3b Código da organização (cadastro)" [push]
+      #4821 TEXT 'Pular por agora'  119x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Pular por agora"
+  #4534 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #4535 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

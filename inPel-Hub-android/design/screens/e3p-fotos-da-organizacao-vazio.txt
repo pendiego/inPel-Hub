@@ -1,0 +1,41 @@
+#4438 FRAME 'E3p Fotos da organização (vazio)'  390x844  at(0,5400)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #4439 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #4440 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #4441 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #4442 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #4443 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #4445 TEXT 'titulo-topo'  262x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Cadastro da organização"
+  #4741 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=12 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #4742 FRAME 'passos'  342x32  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4743 TEXT 'Passo 3 de 4 · Fotos'  342x20  size[fill/hug]  font=Inter Semi Bold 14/20  color=#0000FE {cor/primaria}  text="Passo 3 de 4 · Fotos"
+      #4744 FRAME 'progresso'  342x4  size[fill/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min
+        #4745 FRAME 'passo-1'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4746 FRAME 'passo-2'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4747 FRAME 'passo-3'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4748 FRAME 'passo-4'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+    #4749 TEXT 'Fotos da organização'  342x34  size[fill/hug]  font=Poppins Bold 28/34  color=#111111 {cor/texto}  text="Fotos da organização"
+    #4750 TEXT 'Opcional. Adicione o logo e até 5 fotos.'  342x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="Opcional. Adicione o logo e até 5 fotos. A equipe confere antes de publicar."
+    #4751 FRAME 'linha-logo'  342x92  size[fill/hug]  layout=horizontal gap=16 pad[t0 r0 b0 l0] main=min cross=center
+      #4752 FRAME 'logo-slot'  88x88  layout=vertical gap=4 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave,cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #4753 ICON ic_add_photo_alternate.xml  24x24  tint=#0000FE
+      #4755 FRAME 'textos'  238x92  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min
+        #4756 TEXT 'Logo'  238x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Logo"
+        #4757 TEXT 'JPG ou PNG, até 5 MB.'  238x18  size[fill/hug]  font=Inter Regular 13/18  color=#4A4A57 {cor/suave}  text="JPG ou PNG, até 5 MB."
+        #4758 FRAME 'btn/logo'  160x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r14 b0 l14] main=center cross=center {cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 4487 "E3q Fotos da organização (com fotos)" [smartAnimate]
+          #4759 ICON ic_photo_camera.xml  18x18  tint=#0000FE
+          #4761 TEXT 'Adicionar logo'  105x22  size[hug/hug]  font=Inter Semi Bold 15/22  color=#0000FE {cor/primaria}  text="Adicionar logo"
+    #4762 FRAME 'rotulo'  342x24  size[fill/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center
+      #4763 TEXT 'Fotos'  45x24  size[hug/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Fotos"
+      #4764 FRAME 'sp'  274x24  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+      #4765 TEXT '0/5'  23x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="0/5"
+    #4766 FRAME 'zona-fotos'  342x112  size[fill/fixed]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave,cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 4487 "E3q Fotos da organização (com fotos)" [smartAnimate]
+      #4767 ICON ic_add_photo_alternate.xml  24x24  tint=#0000FE
+      #4769 TEXT 'Adicionar fotos'  96x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#0000FE {cor/primaria}  align=center  text="Adicionar fotos"
+    #4770 TEXT 'JPG ou PNG, até 5 MB cada. Não envie fot'  342x36  size[fill/hug]  font=Inter Regular 13/18  color=#4A4A57 {cor/suave}  text="JPG ou PNG, até 5 MB cada. Não envie fotos de pessoas sem autorização."
+    #4771 FRAME 'sp'  342x114  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #4772 FRAME 'btn/continuar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3391 "E3b Código da organização (cadastro)" [push]
+      #4773 TEXT 'Continuar'  77x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Continuar"
+    #4774 FRAME 'btn/pular'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3391 "E3b Código da organização (cadastro)" [push]
+      #4775 TEXT 'Pular por agora'  119x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Pular por agora"
+  #4485 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #4486 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

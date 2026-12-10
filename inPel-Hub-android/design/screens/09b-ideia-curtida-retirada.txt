@@ -1,90 +1,90 @@
-#1157 FRAME "09b Ideia · curtida retirada"  390x844  at(4950,0)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {var:cor/fundo}  clip
-  #1164 FRAME "status-bar"  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
-    #1165 TEXT "9:41"  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="9:41"
-    #1166 FRAME "sp"  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #1167 FRAME "sistema"  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+#1157 FRAME '09b Ideia · curtida retirada'  390x844  at(4950,0)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #1164 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
+    #1165 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+    #1166 FRAME 'sp'  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #1167 FRAME 'sistema'  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
       #1168 ICON ic_signal_cellular_alt.xml  18x18  tint=#111111
       #1170 ICON ic_wifi.xml  18x18  tint=#111111
       #1172 ICON ic_battery_full.xml  18x18  tint=#111111
-  #1174 FRAME "app-bar"  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r16 b0 l0] main=min cross=center  clip
-    #1175 FRAME "btn/voltar"  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  radius=24  clip  ON onClick -> back  [instant ]
+  #1174 FRAME 'app-bar'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r16 b0 l0] main=min cross=center  clip
+    #1175 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  radius={"radii": [24.0, 24.0, 24.0, 24.0], "smoothing": 0.0}  clip  ON onClick -> back [instant]
       #1176 ICON ic_arrow_back.xml  24x24  tint=#111111
-    #1178 TEXT "Ideia"  326x26  size[fill/hug]  font=Poppins Bold 20/26  color=#111111 {var:cor/texto}  autoresize=height  text="Ideia"
-  #1179 FRAME "conteudo"  390x634  size[fill/fill]  layout=vertical gap=20 pad[t8 r16 b16 l16] main=min cross=min  clip
-    #1180 FRAME "ideia"  358x338  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  stroke=#E6E6EE {var:cor/borda-cartao} w1   radius=20  dropShadow(#111111@0.039 off[0.0, 1.0] blur2 spread0)  dropShadow(#111111@0.051 off[0.0, 6.0] blur16 spread0)  clip
-      #1181 FRAME "autor"  324x48  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=center  clip
-        #1182 FRAME "avatar"  40x40  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFF0D4 {var:cor/laranja-suave}  radius=20  clip
-          #1183 TEXT "MS"  24x20  size[hug/hug]  font=Inter Bold 15/20  color=#111111 {var:cor/texto}  text="MS"
-        #1184 FRAME "t"  216x40  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-          #1185 TEXT "Maria Silva"  216x20  size[fill/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  autoresize=height  text="Maria Silva"
-          #1186 TEXT "Três Vendas · há 2 dias"  216x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {var:cor/suave}  autoresize=height  text="Três Vendas · há 2 dias"
-        #1187 FRAME "btn/mais"  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  radius=24  clip
+    #1178 TEXT 'Ideia'  326x26  size[fill/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Ideia"
+  #1179 FRAME 'conteudo'  390x634  size[fill/fill]  layout=vertical gap=20 pad[t8 r16 b16 l16] main=min cross=min  clip
+    #1180 FRAME 'ideia'  358x338  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi  clip
+      #1181 FRAME 'autor'  324x48  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=center  clip
+        #1182 FRAME 'avatar'  40x40  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFF0D4 {cor/laranja-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  clip
+          #1183 TEXT 'MS'  24x20  size[hug/hug]  font=Inter Bold 15/20  color=#111111 {cor/texto}  text="MS"
+        #1184 FRAME 't'  216x40  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+          #1185 TEXT 'Maria Silva'  216x20  size[fill/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Maria Silva"
+          #1186 TEXT 'Três Vendas · há 2 dias'  216x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Três Vendas · há 2 dias"
+        #1187 FRAME 'btn/mais'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  radius={"radii": [24.0, 24.0, 24.0, 24.0], "smoothing": 0.0}  clip
           #1188 ICON ic_more_horiz.xml  24x24  tint=#111111
-      #1190 FRAME "status"  112x28  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r12 b0 l10] main=min cross=center  fill=#FFF7CC {var:cor/amarelo-suave}  radius=14  clip
+      #1190 FRAME 'status'  112x28  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r12 b0 l10] main=min cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [14.0, 14.0, 14.0, 14.0], "smoothing": 0.0}  clip
         #1191 ICON ic_schedule_2.xml  16x16  tint=#111111
-        #1193 TEXT "Em análise"  68x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#111111 {var:cor/texto}  text="Em análise"
-      #1194 FRAME "txt"  324x140  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #1195 TEXT "Laboratório aberto no Parque Tecnológico"  324x60  size[fill/hug]  font=Poppins Bold 24/30  color=#111111 {var:cor/texto}  autoresize=height  text="Laboratório aberto no Parque Tecnológico"
-        #1196 TEXT "Moradores testam protótipos das startups. Um sábado por mês, com"  324x72  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Moradores testam protótipos das startups. Um sábado por mês, com startups do Parque e da incubadora Conectar."
-      #1197 FRAME "acoes"  324x52  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #1198 FRAME "btn/curtir"  264x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l14] main=center cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#0000FE {var:cor/primaria} w1.5 inside  radius=12  clip  ON onClick -> navigate 1049 "09 Ideia e comentários" [smartAnimate ]
+        #1193 TEXT 'Em análise'  68x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#111111 {cor/texto}  text="Em análise"
+      #1194 FRAME 'txt'  324x140  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #1195 TEXT 'Laboratório aberto no Parque Tecnológico'  324x60  size[fill/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+        #1196 TEXT 'Moradores testam protótipos das startups. Um sábado por mês, com'  324x72  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Moradores testam protótipos das startups. Um sábado por mês, com startups do Parque e da incubadora Conectar."
+      #1197 FRAME 'acoes'  324x52  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #1198 FRAME 'btn/curtir'  264x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l14] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip  ON onClick -> navigate 1049 "09 Ideia e comentários" [smartAnimate]
           #1199 ICON ic_favorite_5.xml  24x24  tint=#0000FE
-          #1201 TEXT "Curtir · 47"  78x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {var:cor/primaria}  text="Curtir · 47"
-        #1202 FRAME "btn/compartilhar"  52x52  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  stroke=#0000FE {var:cor/primaria} w1.5 inside  radius=12  clip
+          #1201 TEXT 'Curtir · 47'  78x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Curtir · 47"
+        #1202 FRAME 'btn/compartilhar'  52x52  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center {cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
           #1203 ICON ic_person_add_3.xml  22x22  tint=#0000FE
-    #1205 FRAME "comentarios"  358x416  size[fill/hug]  layout=vertical gap=12 pad[t0 r0 b0 l0] main=min cross=min  clip
-      #1206 FRAME "cab"  358x44  size[fill/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=spaceBetween cross=center  clip
-        #1207 TEXT "Comentários (12)"  310x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {var:cor/texto}  autoresize=height  text="Comentários (12)"
-        #1208 FRAME "btn/regras"  48x44  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
-          #1209 TEXT "Regras"  48x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#0000FE {var:cor/primaria}  text="Regras"
-      #1210 FRAME "comentario-1"  358x112  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #1211 FRAME "avatar"  36x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFE3F1 {var:cor/rosa-suave}  radius=18  clip
-          #1212 TEXT "RC"  19x20  size[hug/hug]  font=Inter Bold 13/20  color=#111111 {var:cor/texto}  text="RC"
-        #1213 FRAME "corpo"  312x112  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
-          #1214 FRAME "cab"  138x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
-            #1215 TEXT "Rita Costa"  74x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Rita Costa"
-            #1216 TEXT "· há 1 dia"  58x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {var:cor/suave}  text="· há 1 dia"
-          #1217 TEXT "Eu iria! Nunca entrei no Parque e nem sei o que fazem lá dentro."  312x48  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Eu iria! Nunca entrei no Parque e nem sei o que fazem lá dentro."
-          #1218 FRAME "acoes"  176x36  size[hug/hug]  layout=horizontal gap=20 pad[t0 r0 b0 l0] main=min cross=min  clip
-            #1219 FRAME "btn/curtir-com-1"  82x36  size[hug/fixed]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #1205 FRAME 'comentarios'  358x416  size[fill/hug]  layout=vertical gap=12 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #1206 FRAME 'cab'  358x44  size[fill/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=spaceBetween cross=center  clip
+        #1207 TEXT 'Comentários (12)'  310x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {cor/texto}  text="Comentários (12)"
+        #1208 FRAME 'btn/regras'  48x44  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+          #1209 TEXT 'Regras'  48x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#0000FE {cor/primaria}  text="Regras"
+      #1210 FRAME 'comentario-1'  358x112  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #1211 FRAME 'avatar'  36x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFE3F1 {cor/rosa-suave}  radius={"radii": [18.0, 18.0, 18.0, 18.0], "smoothing": 0.0}  clip
+          #1212 TEXT 'RC'  19x20  size[hug/hug]  font=Inter Bold 13/20  color=#111111 {cor/texto}  text="RC"
+        #1213 FRAME 'corpo'  312x112  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+          #1214 FRAME 'cab'  138x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
+            #1215 TEXT 'Rita Costa'  74x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Rita Costa"
+            #1216 TEXT '· há 1 dia'  58x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="· há 1 dia"
+          #1217 TEXT 'Eu iria! Nunca entrei no Parque e nem sei o que fazem lá dentro.'  312x48  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Eu iria! Nunca entrei no Parque e nem sei o que fazem lá dentro."
+          #1218 FRAME 'acoes'  176x36  size[hug/hug]  layout=horizontal gap=20 pad[t0 r0 b0 l0] main=min cross=min  clip
+            #1219 FRAME 'btn/curtir-com-1'  82x36  size[hug/fixed]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
               #1220 ICON ic_favorite_4.xml  18x18  tint=#4A4A57
-              #1222 TEXT "Curtir · 9"  60x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {var:cor/suave}  text="Curtir · 9"
-            #1223 FRAME "btn/responder-1"  74x36  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
-              #1224 TEXT "Responder"  74x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {var:cor/suave}  text="Responder"
-      #1225 FRAME "comentario-2"  358x112  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #1226 FRAME "avatar"  36x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFF7CC {var:cor/amarelo-suave}  radius=18  clip
-          #1227 TEXT "PS"  17x20  size[hug/hug]  font=Inter Bold 13/20  color=#111111 {var:cor/texto}  text="PS"
-        #1228 FRAME "corpo"  312x112  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
-          #1229 FRAME "cab"  154x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
-            #1230 TEXT "Paulo Souza"  90x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Paulo Souza"
-            #1231 TEXT "· há 1 dia"  58x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {var:cor/suave}  text="· há 1 dia"
-          #1232 TEXT "Podia ter ônibus saindo dos bairros, senão só vai quem mora pert"  312x48  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Podia ter ônibus saindo dos bairros, senão só vai quem mora perto."
-          #1233 FRAME "acoes"  176x36  size[hug/hug]  layout=horizontal gap=20 pad[t0 r0 b0 l0] main=min cross=min  clip
-            #1234 FRAME "btn/curtir-com-2"  82x36  size[hug/fixed]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
+              #1222 TEXT 'Curtir · 9'  60x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {cor/suave}  text="Curtir · 9"
+            #1223 FRAME 'btn/responder-1'  74x36  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+              #1224 TEXT 'Responder'  74x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {cor/suave}  text="Responder"
+      #1225 FRAME 'comentario-2'  358x112  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #1226 FRAME 'avatar'  36x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [18.0, 18.0, 18.0, 18.0], "smoothing": 0.0}  clip
+          #1227 TEXT 'PS'  17x20  size[hug/hug]  font=Inter Bold 13/20  color=#111111 {cor/texto}  text="PS"
+        #1228 FRAME 'corpo'  312x112  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+          #1229 FRAME 'cab'  154x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
+            #1230 TEXT 'Paulo Souza'  90x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Paulo Souza"
+            #1231 TEXT '· há 1 dia'  58x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="· há 1 dia"
+          #1232 TEXT 'Podia ter ônibus saindo dos bairros, senão só vai quem mora pert'  312x48  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Podia ter ônibus saindo dos bairros, senão só vai quem mora perto."
+          #1233 FRAME 'acoes'  176x36  size[hug/hug]  layout=horizontal gap=20 pad[t0 r0 b0 l0] main=min cross=min  clip
+            #1234 FRAME 'btn/curtir-com-2'  82x36  size[hug/fixed]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
               #1235 ICON ic_favorite_4.xml  18x18  tint=#4A4A57
-              #1237 TEXT "Curtir · 6"  60x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {var:cor/suave}  text="Curtir · 6"
-            #1238 FRAME "btn/responder-2"  74x36  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
-              #1239 TEXT "Responder"  74x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {var:cor/suave}  text="Responder"
-      #1240 FRAME "comentario-3"  358x112  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #1241 FRAME "avatar"  36x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E4F7DF {var:cor/verde-suave}  radius=18  clip
-          #1242 TEXT "LM"  20x20  size[hug/hug]  font=Inter Bold 13/20  color=#111111 {var:cor/texto}  text="LM"
-        #1243 FRAME "corpo"  312x112  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
-          #1244 FRAME "cab"  153x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
-            #1245 TEXT "Lúcia Moraes"  98x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Lúcia Moraes"
-            #1246 TEXT "· há 3 h"  49x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {var:cor/suave}  text="· há 3 h"
-          #1247 TEXT "Apoio! E depois mostrar o que mudou com a opinião de quem foi."  312x48  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Apoio! E depois mostrar o que mudou com a opinião de quem foi."
-          #1248 FRAME "acoes"  176x36  size[hug/hug]  layout=horizontal gap=20 pad[t0 r0 b0 l0] main=min cross=min  clip
-            #1249 FRAME "btn/curtir-com-3"  82x36  size[hug/fixed]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
+              #1237 TEXT 'Curtir · 6'  60x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {cor/suave}  text="Curtir · 6"
+            #1238 FRAME 'btn/responder-2'  74x36  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+              #1239 TEXT 'Responder'  74x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {cor/suave}  text="Responder"
+      #1240 FRAME 'comentario-3'  358x112  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #1241 FRAME 'avatar'  36x36  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E4F7DF {cor/verde-suave}  radius={"radii": [18.0, 18.0, 18.0, 18.0], "smoothing": 0.0}  clip
+          #1242 TEXT 'LM'  20x20  size[hug/hug]  font=Inter Bold 13/20  color=#111111 {cor/texto}  text="LM"
+        #1243 FRAME 'corpo'  312x112  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+          #1244 FRAME 'cab'  153x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
+            #1245 TEXT 'Lúcia Moraes'  98x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Lúcia Moraes"
+            #1246 TEXT '· há 3 h'  49x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="· há 3 h"
+          #1247 TEXT 'Apoio! E depois mostrar o que mudou com a opinião de quem foi.'  312x48  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Apoio! E depois mostrar o que mudou com a opinião de quem foi."
+          #1248 FRAME 'acoes'  176x36  size[hug/hug]  layout=horizontal gap=20 pad[t0 r0 b0 l0] main=min cross=min  clip
+            #1249 FRAME 'btn/curtir-com-3'  82x36  size[hug/fixed]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
               #1250 ICON ic_favorite_4.xml  18x18  tint=#4A4A57
-              #1252 TEXT "Curtir · 2"  60x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {var:cor/suave}  text="Curtir · 2"
-            #1253 FRAME "btn/responder-3"  74x36  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
-              #1254 TEXT "Responder"  74x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {var:cor/suave}  text="Responder"
-  #1255 FRAME "campo-comentario"  390x86  size[fill/hug]  layout=vertical gap=6 pad[t12 r16 b4 l16] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  dropShadow(#111111@0.059 off[0.0, -1.0] blur0 spread0)  dropShadow(#111111@0.059 off[0.0, -8.0] blur24 spread0)  clip
-    #1256 FRAME "linha"  358x48  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=max  clip
-      #1257 FRAME "btn/campo-comentario"  302x48  size[fill/fixed]  layout=horizontal gap=0 pad[t12 r16 b12 l16] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip  ON onClick -> navigate 1265 "09c Ideia · escrevendo comentário" [smartAnimate ]
-        #1258 TEXT "Escreva um comentário…"  267x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {var:cor/placeholder}  autoresize=height  text="Escreva um comentário…"
-      #1259 FRAME "btn/enviar-comentario"  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#0000FE {var:cor/primaria}  radius=24  clip
-        #1260 ICON ic_send_2.xml  22x22  tint=#FFFFFF
-    #1262 TEXT "Comente com respeito. Ofensas são removidas."  358x16  size[fill/hug]  font=Inter Medium 13/16  color=#4A4A57 {var:cor/suave}  autoresize=height  text="Comente com respeito. Ofensas são removidas."
-  #1263 FRAME "home-indicator"  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
-    #1264 FRAME "barra"  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {var:cor/texto}  radius=3  clip
+              #1252 TEXT 'Curtir · 2'  60x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {cor/suave}  text="Curtir · 2"
+            #1253 FRAME 'btn/responder-3'  74x36  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+              #1254 TEXT 'Responder'  74x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {cor/suave}  text="Responder"
+  #1255 FRAME 'campo-comentario'  390x86  size[fill/hug]  layout=vertical gap=6 pad[t12 r16 b4 l16] main=min cross=min  fill=#FFFFFF {cor/superficie}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.05882353}, "offset": [0.0, -1.0], "radius": 0.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi  clip
+    #1256 FRAME 'linha'  358x48  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=max  clip
+      #1257 FRAME 'btn/campo-comentario'  302x48  size[fill/fixed]  layout=horizontal gap=0 pad[t12 r16 b12 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip  ON onClick -> navigate 1265 "09c Ideia · escrevendo comentário" [smartAnimate]
+        #1258 TEXT 'Escreva um comentário…'  267x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Escreva um comentário…"
+      #1259 FRAME 'btn/enviar-comentario'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [24.0, 24.0, 24.0, 24.0], "smoothing": 0.0}  clip
+        #1260 ICON ic_send_4.xml  22x22  tint=#FFFFFF
+    #1262 TEXT 'Comente com respeito. Ofensas são removidas.'  358x16  size[fill/hug]  font=Inter Medium 13/16  color=#4A4A57 {cor/suave}  text="Comente com respeito. Ofensas são removidas."
+  #1263 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #1264 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

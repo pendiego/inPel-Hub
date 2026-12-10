@@ -1,0 +1,38 @@
+#3083 FRAME 'E7b Criar evento'  390x844  at(6300,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #3084 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #3085 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #3086 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #3087 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #3088 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #3090 TEXT 'titulo-topo'  128x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Criar evento"
+  #3091 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #3098 FRAME 'campo/Nome do evento'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #3099 TEXT 'Nome do evento'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Nome do evento"
+      #3100 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #3101 TEXT 'Ex.: Oficina de prototipagem'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Ex.: Oficina de prototipagem"
+    #3102 FRAME 'data-horario'  342x84  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+      #3103 FRAME 'campo/Data'  165x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+        #3104 TEXT 'Data'  165x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Data"
+        #3105 FRAME 'campo'  165x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+          #3106 TEXT 'dd/mm/aaaa'  130x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="dd/mm/aaaa"
+      #3107 FRAME 'campo/Horário'  165x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+        #3108 TEXT 'Horário'  165x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Horário"
+        #3109 FRAME 'campo'  165x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+          #3110 TEXT '00h às 00h'  130x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="00h às 00h"
+    #3111 FRAME 'campo/Local'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #3112 TEXT 'Local'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Local"
+      #3113 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #3114 TEXT 'Ex.: Parque Tecnológico, sala 1'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Ex.: Parque Tecnológico, sala 1"
+    #3115 FRAME 'campo/Vagas (opcional)'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #3116 TEXT 'Vagas (opcional)'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Vagas (opcional)"
+      #3117 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #3118 TEXT 'Ex.: 40'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Ex.: 40"
+    #3119 FRAME 'aviso-privacidade'  342x94  size[fill/hug]  layout=horizontal gap=12 pad[t14 r16 b14 l16] main=min cross=min  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+      #3120 ICON ic_lock.xml  20x20  tint=#0000FE
+      #3122 TEXT 'O evento é gratuito e aberto. Você vê só'  278x66  size[fill/hug]  font=Inter Medium 15/22  color=#111111 {cor/texto}  text="O evento é gratuito e aberto. Você vê só o total de pessoas, nunca os dados delas."
+    #3123 FRAME 'sp'  342x126  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #3124 FRAME 'btn/enviar-revisao'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3130 "E8b Evento enviado (evento livre)" [push]
+      #3125 ICON ic_send_5.xml  20x20  tint=#FFFFFF
+      #3127 TEXT 'Enviar para revisão'  148x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Enviar para revisão"
+  #3128 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #3129 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

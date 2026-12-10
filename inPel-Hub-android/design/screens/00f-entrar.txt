@@ -1,0 +1,21 @@
+#3014 FRAME '00f Entrar'  390x844  at(2700,1100)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #3015 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #3016 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #3017 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #3018 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #3019 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #3179 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=center  clip
+    #3180 TEXT 'Entrar'  342x38  size[fill/hug]  font=Poppins Bold 32/38  color=#111111 {cor/texto}  align=center  text="Entrar"
+    #3181 TEXT 'Use o WhatsApp da sua conta. Enviamos um'  342x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  align=center  text="Use o WhatsApp da sua conta. Enviamos um código para confirmar."
+    #3182 FRAME 'campo/Seu WhatsApp'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #3183 TEXT 'Seu WhatsApp'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Seu WhatsApp"
+      #3184 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #3185 TEXT '(53) 9 0000-0000'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="(53) 9 0000-0000"
+    #3186 FRAME 'sp'  342x350  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #3187 FRAME 'btn/receber-codigo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 1842 "00e Confirmar código" [push]
+      #3188 ICON ic_send_5.xml  20x20  tint=#FFFFFF
+      #3190 TEXT 'Receber código no WhatsApp'  231x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Receber código no WhatsApp"
+    #3191 FRAME 'btn/criar-conta'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 1801 "00d Criar conta" [push]
+      #3192 TEXT 'Não tenho conta. Criar conta'  222x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Não tenho conta. Criar conta"
+  #3045 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #3046 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

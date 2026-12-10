@@ -1,0 +1,30 @@
+#4101 FRAME 'S1 Busca'  390x844  at(900,4500)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #4102 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #4103 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #4104 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #4105 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #4106 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #4341 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #4342 FRAME 'campo-busca'  342x52  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/primaria}  stroke=#0000FE w2  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 4134 "S1b Busca · resultados" [smartAnimate]
+      #4343 ICON ic_search.xml  24x24  tint=#4A4A57
+      #4345 TEXT 'Buscar eventos e ideias'  270x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Buscar eventos e ideias"
+    #4346 TEXT 'Sugestões'  342x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Sugestões"
+    #4347 FRAME 'sugestoes'  342x90  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min wrap
+      #4348 FRAME 'chip/Encontro'  97x41  size[hug/hug]  layout=horizontal gap=0 pad[t8 r14 b8 l14] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  ON onClick -> navigate 4134 "S1b Busca · resultados" [smartAnimate]
+        #4349 TEXT 'Encontro'  66x22  size[hug/hug]  font=Inter Semi Bold 15/22  color=#111111 {cor/texto}  text="Encontro"
+      #4350 FRAME 'chip/Oficina'  83x41  size[hug/hug]  layout=horizontal gap=0 pad[t8 r14 b8 l14] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  ON onClick -> navigate 4134 "S1b Busca · resultados" [smartAnimate]
+        #4351 TEXT 'Oficina'  52x22  size[hug/hug]  font=Inter Semi Bold 15/22  color=#111111 {cor/texto}  text="Oficina"
+      #4352 FRAME 'chip/Parque Tecnológico'  175x41  size[hug/hug]  layout=horizontal gap=0 pad[t8 r14 b8 l14] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  ON onClick -> navigate 4134 "S1b Busca · resultados" [smartAnimate]
+        #4353 TEXT 'Parque Tecnológico'  144x22  size[hug/hug]  font=Inter Semi Bold 15/22  color=#111111 {cor/texto}  text="Parque Tecnológico"
+      #4354 FRAME 'chip/Acessibilidade'  138x41  size[hug/hug]  layout=horizontal gap=0 pad[t8 r14 b8 l14] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  ON onClick -> navigate 4134 "S1b Busca · resultados" [smartAnimate]
+        #4355 TEXT 'Acessibilidade'  107x22  size[hug/hug]  font=Inter Semi Bold 15/22  color=#111111 {cor/texto}  text="Acessibilidade"
+    #4356 TEXT 'Buscas recentes'  342x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Buscas recentes"
+    #4357 FRAME 'busca-recente'  342x44  size[fill/hug]  layout=horizontal gap=12 pad[t10 r0 b10 l0] main=min cross=center  ON onClick -> navigate 4134 "S1b Busca · resultados" [smartAnimate]
+      #4358 ICON ic_schedule.xml  20x20  tint=#4A4A57
+      #4360 TEXT 'laboratório aberto'  310x24  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="laboratório aberto"
+    #4361 FRAME 'busca-recente'  342x44  size[fill/hug]  layout=horizontal gap=12 pad[t10 r0 b10 l0] main=min cross=center  ON onClick -> navigate 4134 "S1b Busca · resultados" [smartAnimate]
+      #4362 ICON ic_schedule.xml  20x20  tint=#4A4A57
+      #4364 TEXT 'café com inovação'  310x24  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="café com inovação"
+    #4365 TEXT 'A busca é simulada no protótipo: tocar n'  342x36  size[fill/hug]  font=Inter Regular 13/18  color=#4A4A57 {cor/suave}  text="A busca é simulada no protótipo: tocar no campo preenche “lab”."
+  #4132 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #4133 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

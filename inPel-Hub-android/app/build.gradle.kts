@@ -15,6 +15,22 @@ android {
         versionName = "1.0"
     }
 
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
+        }
+    }
+
+    androidResources {
+        localeFilters += listOf("pt")
+    }
+
+    packaging {
+        resources.excludes += listOf("/META-INF/{AL2.0,LGPL2.1}", "/META-INF/*.version", "/kotlin/**", "**/*.kotlin_builtins", "DebugProbesKt.bin")
+    }
+
     buildFeatures {
         compose = true
     }

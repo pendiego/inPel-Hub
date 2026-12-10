@@ -1,0 +1,32 @@
+#2129 FRAME 'E8 Evento enviado'  390x844  at(3150,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #2130 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #2131 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #2132 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #2133 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #2134 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #2487 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=center  clip
+    #3343 FRAME 'selo'  72x72  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E4F7DF {cor/verde-suave}  radius={"radii": [36.0, 36.0, 36.0, 36.0], "smoothing": 0.0}
+      #3344 ICON ic_check_circle_3.xml  36x36  tint=#0F5A00
+    #2491 TEXT 'Evento enviado para revisão'  342x76  size[fill/hug]  font=Poppins Bold 32/38  color=#111111 {cor/texto}  align=center  text="Evento enviado para revisão"
+    #2492 TEXT 'A equipe do inPel confere e publica na a'  342x96  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  align=center  text="A equipe do inPel confere e publica na agenda com o selo “Organizado por Hut8”. A ideia da Maria passa a mostrar “Hospedada por Hut8”."
+    #2493 FRAME 'cartao/evento'  342x112  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #2494 FRAME 'evento'  308x78  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #2495 FRAME 'data'  60x76  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [8.0, 8.0, 8.0, 8.0], "smoothing": 0.0}
+          #2496 TEXT 'DEZ'  60x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  align=center  text="DEZ"
+          #2497 TEXT '12'  60x30  size[fill/hug]  font=Poppins Bold 26/30  color=#0000FE {cor/primaria}  align=center  text="12"
+          #2498 TEXT 'SÁB'  60x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  align=center  text="SÁB"
+        #2499 FRAME 'info'  236x78  size[fill/hug]  layout=vertical gap=6 pad[t0 r0 b0 l0] main=min cross=min
+          #2500 FRAME 'tag/Em revisão'  109x28  size[hug/hug]  layout=horizontal gap=4 pad[t6 r10 b6 l10] main=min cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [14.0, 14.0, 14.0, 14.0], "smoothing": 0.0}
+            #2501 ICON ic_hourglass_top.xml  16x16  tint=#8A4B00
+            #2503 TEXT 'Em revisão'  69x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#8A4B00 {cor/laranja-escuro}  text="Em revisão"
+          #2504 TEXT 'Laboratório aberto no Parque Tecnológico'  236x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+    #3346 FRAME 'aviso'  342x72  size[fill/hug]  layout=horizontal gap=12 pad[t14 r16 b14 l16] main=min cross=min  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+      #3347 ICON ic_info.xml  20x20  tint=#0000FE
+      #3349 TEXT 'A resposta chega no WhatsApp do responsá'  278x44  size[fill/hug]  font=Inter Medium 15/22  color=#111111 {cor/texto}  text="A resposta chega no WhatsApp do responsável."
+    #2505 FRAME 'sp'  342x60  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #2506 FRAME 'btn/voltar-painel'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2024 "E5 Painel da organização" [push]
+      #2507 TEXT 'Voltar ao painel'  121x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Voltar ao painel"
+    #2508 FRAME 'btn/ver-agenda'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2558 "E9 Agenda · organizado por" [push]
+      #2509 TEXT 'Ver como aparece na agenda'  226x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Ver como aparece na agenda"
+  #2162 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #2163 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

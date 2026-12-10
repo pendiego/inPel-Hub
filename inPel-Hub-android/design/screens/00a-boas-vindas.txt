@@ -1,32 +1,34 @@
-#1500 FRAME "00a Boas-vindas"  390x844  at(0,1100)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {var:cor/fundo}  clip
-  #1507 FRAME "status-bar"  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
-    #1508 TEXT "9:41"  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="9:41"
-    #1509 FRAME "sp"  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #1510 FRAME "sistema"  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+#1500 FRAME '00a Boas-vindas'  390x844  at(0,1100)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #1507 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
+    #1508 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+    #1509 FRAME 'sp'  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #1510 FRAME 'sistema'  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
       #1511 ICON ic_signal_cellular_alt.xml  18x18  tint=#111111
       #1513 ICON ic_wifi.xml  18x18  tint=#111111
       #1515 ICON ic_battery_full.xml  18x18  tint=#111111
-  #1517 FRAME "topo-onb"  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r8 b0 l16] main=min cross=center  clip
-    #1518 FRAME "sp"  310x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #1519 FRAME "btn/pular"  56x44  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r8 b0 l8] main=min cross=center  clip  ON onClick -> navigate 6 "01 Agenda aberta" [dissolve ]
-      #1520 TEXT "Pular"  40x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {var:cor/primaria}  text="Pular"
-  #1521 FRAME "conteudo"  390x632  size[fill/fill]  layout=vertical gap=20 pad[t0 r24 b24 l24] main=min cross=center  clip
-    #1522 FRAME "hero"  342x236  size[fill/hug]  layout=horizontal gap=0 pad[t8 r0 b8 l0] main=center cross=min  clip
-      #1523 FRAME "logo-completo"  220x220  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=IMAGE(logo_completo.png)  clip
-    #1524 FRAME "txt"  342x204  size[fill/hug]  layout=vertical gap=12 pad[t0 r0 b0 l0] main=min cross=min  clip
-      #1525 TEXT "A inovação de Pelotas também é sua."  342x114  size[fill/hug]  font=Poppins Bold 32/38  ls={'unit': 'percent', 'value': -1.0}  color=#111111 {var:cor/texto}  align=center  autoresize=height  text="A inovação\nde Pelotas\ntambém é sua."
-      #1526 TEXT "Veja encontros abertos, convide quem você conhece e acompanhe o "  342x78  size[fill/hug]  font=Inter Regular 17/26  color=#4A4A57 {var:cor/suave}  align=center  autoresize=height  text="Veja encontros abertos, convide quem você conhece e acompanhe o que cada encontro gerou para a cidade."
-    #1527 FRAME "espaco"  342x64  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #1528 FRAME "garantia"  0x0  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
-    #1800 FRAME "Frame 1"  289x24  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min
+  #1517 FRAME 'topo-onb'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r8 b0 l16] main=min cross=center  clip
+    #1518 FRAME 'sp'  303x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #3234 FRAME 'btn/entrar'  63x44  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r8 b0 l8] main=center cross=center  clip  ON onClick -> navigate 3014 "00f Entrar" [push]
+      #3235 TEXT 'Entrar'  47x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Entrar"
+  #1521 FRAME 'conteudo'  390x632  size[fill/fill]  layout=vertical gap=20 pad[t0 r24 b24 l24] main=min cross=center  clip
+    #1522 FRAME 'hero'  342x236  size[fill/hug]  layout=horizontal gap=0 pad[t8 r0 b8 l0] main=center cross=min  clip
+      #1523 FRAME 'logo-completo'  220x220  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=image:R.drawable.logo_completo  clip
+    #1524 FRAME 'txt'  342x204  size[fill/hug]  layout=vertical gap=12 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #1525 TEXT 'A inovação de Pelotas também é sua.'  342x114  size[fill/hug]  font=Poppins Bold 32/38 ls=-1percent  color=#111111 {cor/texto}  align=center  text="A inovação\nde Pelotas\ntambém é sua."
+      #1526 TEXT 'Veja encontros abertos, convide quem você conhece e acompanhe o '  342x78  size[fill/hug]  font=Inter Regular 17/26  color=#4A4A57 {cor/suave}  align=center  text="Veja encontros abertos, convide quem você conhece e acompanhe o que cada encontro gerou para a cidade."
+    #1527 FRAME 'espaco'  342x0  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #1528 FRAME 'garantia'  0x0  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #1800 FRAME 'Frame 1'  300x24  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min
       #1529 ICON ic_verified_user.xml  20x20  tint=#0F5A00
-      #1531 TEXT "Gratuito e com cadastro opcional."  261x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {var:cor/texto}  text="Gratuito e com cadastro opcional."
-  #1532 FRAME "rodape-onb"  390x88  size[fill/hug]  layout=vertical gap=20 pad[t0 r16 b8 l16] main=min cross=center  clip
-    #1533 FRAME "paginas"  52x8  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center  clip
-      #1534 FRAME "d0"  24x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {var:cor/primaria}  radius=4  clip
-      #1535 FRAME "d1"  8x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#70707F {var:cor/borda-controle}  radius=4  clip
-      #1536 FRAME "d2"  8x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#70707F {var:cor/borda-controle}  radius=4  clip
-    #1537 FRAME "btn/comecar"  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {var:cor/primaria}  radius=12  clip  ON onClick -> navigate 1541 "00b Como funciona" [push left]
-      #1538 TEXT "Começar"  71x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {var:cor/sobre-primaria}  text="Começar"
-  #1539 FRAME "home-indicator"  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
-    #1540 FRAME "barra"  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {var:cor/texto}  radius=3  clip
+      #1531 TEXT 'Gratuito. Entre com seu WhatsApp.'  272x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Gratuito. Entre com seu WhatsApp."
+    #2556 FRAME 'btn/organizacao'  215x44  size[hug/hug]  layout=horizontal gap=6 pad[t10 r12 b10 l12] main=min cross=center  clip  ON onClick -> navigate 1884 "E1 Para organizações" [push]
+      #2557 TEXT 'Sou de uma organização'  191x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Sou de uma organização"
+  #1532 FRAME 'rodape-onb'  390x88  size[fill/hug]  layout=vertical gap=20 pad[t0 r16 b8 l16] main=min cross=center  clip
+    #1533 FRAME 'paginas'  52x8  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #1534 FRAME 'd0'  24x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [4.0, 4.0, 4.0, 4.0], "smoothing": 0.0}  clip
+      #1535 FRAME 'd1'  8x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#70707F {cor/borda-controle}  radius={"radii": [4.0, 4.0, 4.0, 4.0], "smoothing": 0.0}  clip
+      #1536 FRAME 'd2'  8x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#70707F {cor/borda-controle}  radius={"radii": [4.0, 4.0, 4.0, 4.0], "smoothing": 0.0}  clip
+    #1537 FRAME 'btn/comecar'  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip  ON onClick -> navigate 1541 "00b Como funciona" [push]
+      #1538 TEXT 'Começar'  71x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Começar"
+  #1539 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #1540 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

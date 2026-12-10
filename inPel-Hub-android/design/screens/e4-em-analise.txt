@@ -1,0 +1,37 @@
+#1989 FRAME 'E4 Em análise'  390x844  at(1350,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #1990 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #1991 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #1992 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #1993 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #1994 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #2304 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=center  clip
+    #2305 FRAME 'selo'  72x72  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [36.0, 36.0, 36.0, 36.0], "smoothing": 0.0}
+      #2306 ICON ic_hourglass_top_2.xml  36x36  tint=#8A4B00
+    #2308 TEXT 'Cadastro enviado'  342x38  size[fill/hug]  font=Poppins Bold 32/38  color=#111111 {cor/texto}  align=center  text="Cadastro enviado"
+    #2309 TEXT 'A equipe do inPel e o Parque Tecnológico'  342x72  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  align=center  text="A equipe do inPel e o Parque Tecnológico vão conferir os dados. Avisamos pelo WhatsApp (53) 99123-4567."
+    #2310 FRAME 'cartao/andamento'  342x226  size[fill/hug]  layout=vertical gap=14 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #2311 TEXT 'Andamento'  308x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Andamento"
+      #2312 FRAME 'etapa-1'  308x42  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #2313 ICON ic_check_circle_5.xml  24x24  tint=#0F5A00
+        #2315 FRAME 'textos'  272x42  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+          #2316 TEXT 'Dados recebidos'  272x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Dados recebidos"
+          #2317 TEXT 'Recebido hoje'  272x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Recebido hoje"
+      #2318 FRAME 'etapa-2'  308x42  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #2319 ICON ic_hourglass_top_3.xml  24x24  tint=#8A4B00
+        #2321 FRAME 'textos'  272x42  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+          #2322 TEXT 'Equipe do inPel'  272x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Equipe do inPel"
+          #2323 TEXT 'Em análise'  272x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Em análise"
+      #2324 FRAME 'etapa-3'  308x42  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #2325 ICON ic_schedule_3.xml  24x24  tint=#6B6B78
+        #2327 FRAME 'textos'  272x42  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+          #2328 TEXT 'Parque Tecnológico'  272x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Parque Tecnológico"
+          #2329 TEXT 'Aguardando'  272x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Aguardando"
+    #2334 FRAME 'sp'  342x28  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #2335 FRAME 'btn/ver-agenda'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 1500 "00a Boas-vindas" [push]
+      #2336 TEXT 'Voltar ao início'  115x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Voltar ao início"
+    #2337 FRAME 'btn/simular-aprovacao'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2024 "E5 Painel da organização" [push]
+      #2338 TEXT 'Simular aprovação'  145x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Simular aprovação"
+    #3728 FRAME 'btn/simular-ajustes'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3430 "E4b Em análise · ajustes pedidos" [push]
+      #3729 TEXT 'Simular ajustes'  119x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Simular ajustes"
+  #2022 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #2023 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

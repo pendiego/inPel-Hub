@@ -1,5 +1,6 @@
 package br.ufpel.inpel.hub.ui.screens
 
+import br.ufpel.inpel.hub.ui.components.riseIn
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -12,7 +13,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicText
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -26,9 +29,10 @@ import br.ufpel.inpel.hub.nav.AppState
 import br.ufpel.inpel.hub.nav.Screen
 import br.ufpel.inpel.hub.ui.components.HomeIndicatorSpacer
 import br.ufpel.inpel.hub.ui.components.InpelIcon
+import br.ufpel.inpel.hub.ui.components.OnboardingEnterBar
 import br.ufpel.inpel.hub.ui.components.OnboardingFooter
-import br.ufpel.inpel.hub.ui.components.OnboardingSkipBar
 import br.ufpel.inpel.hub.ui.components.StatusBarSpacer
+import br.ufpel.inpel.hub.ui.components.TextLinkButton
 import br.ufpel.inpel.hub.ui.components.centered
 import br.ufpel.inpel.hub.ui.theme.InpelColors
 import br.ufpel.inpel.hub.ui.theme.inter
@@ -38,17 +42,17 @@ import br.ufpel.inpel.hub.ui.theme.poppins
 fun WelcomeScreen(state: AppState) {
     Column(Modifier.fillMaxSize().background(InpelColors.fundo)) {
         StatusBarSpacer()
-        OnboardingSkipBar { state.finishOnboarding() }
+        OnboardingEnterBar { state.navigate(Screen.SignIn) }
         Column(
-            Modifier.weight(1f).fillMaxWidth().padding(start = 24.dp, end = 24.dp, bottom = 24.dp),
+            Modifier.weight(1f).fillMaxWidth().verticalScroll(rememberScrollState()).padding(start = 24.dp, end = 24.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(20.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            Box(Modifier.fillMaxWidth().height(236.dp).padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
+            Box(Modifier.riseIn().fillMaxWidth().height(236.dp).padding(vertical = 8.dp), contentAlignment = Alignment.Center) {
                 Image(painterResource(R.drawable.logo_completo), contentDescription = null, modifier = Modifier.size(220.dp))
             }
             Column(
-                Modifier.fillMaxWidth(),
+                Modifier.riseIn(70).fillMaxWidth(),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
@@ -63,15 +67,18 @@ fun WelcomeScreen(state: AppState) {
                     style = inter(17.sp, 26.sp, FontWeight.Normal, InpelColors.suave).centered(),
                 )
             }
-            Spacer(Modifier.weight(1f))
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
+            // Figma keeps two empty 0dp frames here, which add 40dp between the text and the guarantee line.
+            Spacer(Modifier.height(0.dp))
+            Spacer(Modifier.height(0.dp))
+            Row(Modifier.riseIn(140), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
                 InpelIcon(R.drawable.ic_verified_user, 20.dp, InpelColors.verdeEscuro)
                 BasicText(
-                    "Gratuito e com cadastro opcional.",
+                    "Gratuito. Entre com seu WhatsApp.",
                     style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.texto),
                     softWrap = false,
                 )
             }
+            TextLinkButton("Sou de uma organização", { state.navigate(Screen.OrgIntro) })
         }
         OnboardingFooter(page = 0, label = "Começar") { state.navigate(Screen.HowItWorks) }
         HomeIndicatorSpacer()

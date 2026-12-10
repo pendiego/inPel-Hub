@@ -1,50 +1,50 @@
-#515 FRAME "06 Propor ideia"  390x844  at(2250,0)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {var:cor/fundo}  clip
-  #522 FRAME "status-bar"  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
-    #523 TEXT "9:41"  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="9:41"
-    #524 FRAME "sp"  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #525 FRAME "sistema"  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+#515 FRAME '06 Propor ideia'  390x844  at(2250,0)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #522 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
+    #523 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+    #524 FRAME 'sp'  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #525 FRAME 'sistema'  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
       #526 ICON ic_signal_cellular_alt.xml  18x18  tint=#111111
       #528 ICON ic_wifi.xml  18x18  tint=#111111
       #530 ICON ic_battery_full.xml  18x18  tint=#111111
-  #532 FRAME "app-bar"  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r16 b0 l0] main=min cross=center  clip
-    #533 FRAME "btn/voltar"  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  radius=24  clip  ON onClick -> back  [instant ]
+  #532 FRAME 'app-bar'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r16 b0 l0] main=min cross=center  clip
+    #533 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  radius={"radii": [24.0, 24.0, 24.0, 24.0], "smoothing": 0.0}  clip  ON onClick -> back [instant]
       #534 ICON ic_arrow_back.xml  24x24  tint=#111111
-    #536 TEXT "Propor uma ideia"  326x26  size[fill/hug]  font=Poppins Bold 20/26  color=#111111 {var:cor/texto}  autoresize=height  text="Propor uma ideia"
-  #537 FRAME "conteudo"  390x720  size[fill/fill]  layout=vertical gap=16 pad[t8 r16 b16 l16] main=min cross=min  clip
-    #538 TEXT "Nossa equipe lê todas as ideias. Outras pessoas podem curtir e c"  358x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  autoresize=height  text="Nossa equipe lê todas as ideias. Outras pessoas podem curtir e comentar a sua."
-    #539 FRAME "ideia"  358x148  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
-      #540 FRAME "campo/Sua ideia ou problema"  358x128  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #541 FRAME "rotulo"  172x24  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
-          #542 TEXT "Sua ideia ou problema"  172x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {var:cor/texto}  text="Sua ideia ou problema"
-        #543 FRAME "campo"  358x96  size[fill/fixed]  layout=horizontal gap=8 pad[t14 r16 b14 l16] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=12  clip
-          #544 TEXT "Ex.: visitas de escolas ao Parque Tecnológico"  323x48  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {var:cor/placeholder}  autoresize=height  text="Ex.: visitas de escolas ao Parque Tecnológico"
-      #545 TEXT "0/500"  358x16  size[fill/hug]  font=Inter Medium 13/16  color=#4A4A57 {var:cor/suave}  align=right  autoresize=height  text="0/500"
-    #546 FRAME "campo/Seu bairro"  358x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-      #547 FRAME "rotulo"  162x24  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #548 TEXT "Seu bairro"  80x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {var:cor/texto}  text="Seu bairro"
-        #549 TEXT "(opcional)"  76x24  size[hug/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  text="(opcional)"
-      #550 FRAME "campo"  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t14 r16 b14 l16] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=12  clip
-        #551 TEXT "Escolha o bairro"  291x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {var:cor/placeholder}  autoresize=height  text="Escolha o bairro"
+    #536 TEXT 'Propor uma ideia'  326x26  size[fill/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Propor uma ideia"
+  #537 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t8 r16 b16 l16] main=min cross=min  clip
+    #538 TEXT 'Nossa equipe lê todas as ideias. Outras pessoas podem curtir e c'  358x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="Nossa equipe lê todas as ideias. Outras pessoas podem curtir e comentar a sua."
+    #539 FRAME 'ideia'  358x148  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #540 FRAME 'campo/Sua ideia ou problema'  358x128  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #541 FRAME 'rotulo'  172x24  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
+          #542 TEXT 'Sua ideia ou problema'  172x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Sua ideia ou problema"
+        #543 FRAME 'campo'  358x96  size[fill/fixed]  layout=horizontal gap=8 pad[t14 r16 b14 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+          #544 TEXT 'Ex.: visitas de escolas ao Parque Tecnológico'  323x48  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Ex.: visitas de escolas ao Parque Tecnológico"
+      #545 TEXT '0/500'  358x16  size[fill/hug]  font=Inter Medium 13/16  color=#4A4A57 {cor/suave}  align=right  text="0/500"
+    #546 FRAME 'campo/Seu bairro'  358x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #547 FRAME 'rotulo'  162x24  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #548 TEXT 'Seu bairro'  80x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Seu bairro"
+        #549 TEXT '(opcional)'  76x24  size[hug/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="(opcional)"
+      #550 FRAME 'campo'  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t14 r16 b14 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+        #551 TEXT 'Escolha o bairro'  291x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Escolha o bairro"
         #552 ICON ic_expand_more.xml  24x24  tint=#4A4A57
-    #554 FRAME "campo/resposta"  358x76  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-      #555 FRAME "rotulo"  183x24  size[hug/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #556 TEXT "Quer receber resposta?"  183x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {var:cor/texto}  text="Quer receber resposta?"
-      #557 FRAME "opcoes"  332x44  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #558 FRAME "chip/WhatsApp"  124x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l10] main=min cross=center  fill=#0000FE {var:cor/primaria}  radius=12  clip
+    #554 FRAME 'campo/resposta'  358x76  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #555 FRAME 'rotulo'  183x24  size[hug/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #556 TEXT 'Quer receber resposta?'  183x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Quer receber resposta?"
+      #557 FRAME 'opcoes'  332x44  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #558 FRAME 'chip/WhatsApp'  124x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l10] main=min cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
           #559 ICON ic_check.xml  18x18  tint=#FFFFFF
-          #561 TEXT "WhatsApp"  77x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#FFFFFF {var:cor/sobre-primaria}  text="WhatsApp"
-        #562 FRAME "chip/E-mail"  76x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=12  clip
-          #563 TEXT "E-mail"  47x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="E-mail"
-        #564 FRAME "chip/Não preciso"  116x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=12  clip
-          #565 TEXT "Não preciso"  87x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Não preciso"
-    #566 FRAME "campo/Seu WhatsApp"  358x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-      #567 FRAME "rotulo"  115x24  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #568 TEXT "Seu WhatsApp"  115x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {var:cor/texto}  text="Seu WhatsApp"
-      #569 FRAME "campo"  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t14 r16 b14 l16] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=12  clip
-        #570 TEXT "(53) 9 0000-0000"  323x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {var:cor/placeholder}  autoresize=height  text="(53) 9 0000-0000"
-    #571 FRAME "espaco"  358x108  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #572 FRAME "btn/enviar-ideia"  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {var:cor/primaria}  radius=12  clip  ON onClick -> navigate 578 "07 Ideia enviada" [smartAnimate ]
-      #573 ICON ic_send.xml  20x20  tint=#FFFFFF
-      #575 TEXT "Enviar ideia"  90x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {var:cor/sobre-primaria}  text="Enviar ideia"
-  #576 FRAME "home-indicator"  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
-    #577 FRAME "barra"  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {var:cor/texto}  radius=3  clip
+          #561 TEXT 'WhatsApp'  77x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#FFFFFF {cor/sobre-primaria}  text="WhatsApp"
+        #562 FRAME 'chip/E-mail'  76x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+          #563 TEXT 'E-mail'  47x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="E-mail"
+        #564 FRAME 'chip/Não preciso'  116x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+          #565 TEXT 'Não preciso'  87x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Não preciso"
+    #566 FRAME 'campo/Seu WhatsApp'  358x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #567 FRAME 'rotulo'  115x24  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #568 TEXT 'Seu WhatsApp'  115x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Seu WhatsApp"
+      #569 FRAME 'campo'  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t14 r16 b14 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+        #570 TEXT '(53) 9 0000-0000'  323x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="(53) 9 0000-0000"
+    #571 FRAME 'espaco'  358x108  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #572 FRAME 'btn/enviar-ideia'  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip  ON onClick -> navigate 578 "07 Ideia enviada" [smartAnimate]
+      #573 ICON ic_send_3.xml  20x20  tint=#FFFFFF
+      #575 TEXT 'Enviar ideia'  90x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Enviar ideia"
+  #576 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #577 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

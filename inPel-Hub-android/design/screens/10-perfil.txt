@@ -1,98 +1,98 @@
-#1677 FRAME "10 Perfil"  390x844  at(1350,1100)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {var:cor/fundo}  clip
-  #1684 FRAME "status-bar"  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
-    #1685 TEXT "9:41"  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="9:41"
-    #1686 FRAME "sp"  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #1687 FRAME "sistema"  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+#1677 FRAME '10 Perfil'  390x844  at(1350,1100)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #1684 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
+    #1685 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+    #1686 FRAME 'sp'  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #1687 FRAME 'sistema'  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
       #1688 ICON ic_signal_cellular_alt.xml  18x18  tint=#111111
       #1690 ICON ic_wifi.xml  18x18  tint=#111111
       #1692 ICON ic_battery_full.xml  18x18  tint=#111111
-  #1694 FRAME "app-bar"  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r16 b0 l0] main=min cross=center  clip
-    #1695 FRAME "btn/voltar"  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  radius=24  clip  ON onClick -> back  [instant ]
+  #1694 FRAME 'app-bar'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r16 b0 l0] main=min cross=center  clip
+    #1695 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  radius={"radii": [24.0, 24.0, 24.0, 24.0], "smoothing": 0.0}  clip  ON onClick -> back [instant]
       #1696 ICON ic_arrow_back.xml  24x24  tint=#111111
-    #1698 TEXT "Seu perfil"  326x26  size[fill/hug]  font=Poppins Bold 20/26  color=#111111 {var:cor/texto}  autoresize=height  text="Seu perfil"
-  #1699 FRAME "conteudo"  390x720  size[fill/fill]  layout=vertical gap=16 pad[t8 r16 b16 l16] main=min cross=min  clip  scroll=vertical
-    #1700 FRAME "cab-perfil"  358x72  size[fill/hug]  layout=horizontal gap=14 pad[t0 r0 b0 l0] main=min cross=center  clip
-      #1701 FRAME "avatar"  64x64  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {var:cor/primaria-suave}  radius=32  clip
-        #1702 TEXT "DR"  21x20  size[hug/hug]  font=Inter Bold 15/20  color=#111111 {var:cor/texto}  text="DR"
-      #1703 FRAME "t"  218x72  size[fill/hug]  layout=vertical gap=2 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #1704 TEXT "Diego Ruas"  218x30  size[fill/hug]  font=Poppins Bold 24/30  color=#111111 {var:cor/texto}  autoresize=height  text="Diego Ruas"
-        #1705 TEXT "Fragata · no inPel Hub desde nov 2026"  218x40  size[fill/hug]  font=Inter Regular 15/20  color=#4A4A57 {var:cor/suave}  autoresize=height  text="Fragata · no inPel Hub desde nov 2026"
-      #1706 FRAME "btn/editar-perfil"  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  stroke=#0000FE {var:cor/primaria} w1.5 inside  radius=24  clip
-        #1707 ICON ic_edit_2.xml  22x22  tint=#0000FE
-    #1709 FRAME "numeros"  358x76  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
-      #1710 FRAME "n1"  112.667x76  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#FFF0D4 {var:cor/laranja-suave}  radius=20  clip
-        #1711 TEXT "3"  17x32  size[hug/hug]  font=Poppins Bold 28/32  color=#111111 {var:cor/texto}  text="3"
-        #1712 TEXT "encontros"  88.6667x20  size[fill/hug]  font=Inter Medium 14/20  color=#111111 {var:cor/texto}  autoresize=height  text="encontros"
-      #1713 FRAME "n2"  112.667x76  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#FFE3F1 {var:cor/rosa-suave}  radius=20  clip
-        #1714 TEXT "2"  16x32  size[hug/hug]  font=Poppins Bold 28/32  color=#111111 {var:cor/texto}  text="2"
-        #1715 TEXT "ideias"  88.6667x20  size[fill/hug]  font=Inter Medium 14/20  color=#111111 {var:cor/texto}  autoresize=height  text="ideias"
-      #1716 FRAME "n3"  112.667x76  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#E4F7DF {var:cor/verde-suave}  radius=20  clip
-        #1717 TEXT "14"  30x32  size[hug/hug]  font=Poppins Bold 28/32  color=#111111 {var:cor/texto}  text="14"
-        #1718 TEXT "curtidas dadas"  88.6667x20  size[fill/hug]  font=Inter Medium 14/20  color=#111111 {var:cor/texto}  autoresize=height  text="curtidas"
-    #1719 FRAME "proximo"  358x146  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  stroke=#E6E6EE {var:cor/borda-cartao} w1   radius=20  dropShadow(#111111@0.039 off[0.0, 1.0] blur2 spread0)  dropShadow(#111111@0.051 off[0.0, 6.0] blur16 spread0)  clip
-      #1720 TEXT "Seu próximo encontro"  324x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {var:cor/texto}  autoresize=height  text="Seu próximo encontro"
-      #1721 FRAME "btn/proximo-evento"  324x76  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip  ON onClick -> navigate 139 "02 Agenda · você vai" [dissolve ]
-        #1722 FRAME "data"  60x76  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {var:cor/primaria-suave}  radius=8  clip
-          #1723 TEXT "DEZ"  27x16  size[hug/hug]  font=Inter Semi Bold 13/16  ls={'unit': 'percent', 'value': 4.0}  color=#4A4A57 {var:cor/suave}  text="DEZ"
-          #1724 TEXT "10"  27x30  size[hug/hug]  font=Poppins Bold 26/30  color=#0000FE {var:cor/primaria}  text="10"
-          #1725 TEXT "QUI"  25x16  size[hug/hug]  font=Inter Semi Bold 13/16  ls={'unit': 'percent', 'value': 4.0}  color=#4A4A57 {var:cor/suave}  text="QUI"
-        #1726 FRAME "t"  252x68  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
-          #1727 TEXT "Café com inovação: o que é o inPel?"  252x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {var:cor/texto}  autoresize=height  text="Café com inovação: o que é o inPel?"
-          #1728 FRAME "ok"  235x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #1698 TEXT 'Seu perfil'  326x26  size[fill/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Seu perfil"
+  #1699 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t8 r16 b16 l16] main=min cross=min  clip
+    #1700 FRAME 'cab-perfil'  358x72  size[fill/hug]  layout=horizontal gap=14 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #1701 FRAME 'avatar'  64x64  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [32.0, 32.0, 32.0, 32.0], "smoothing": 0.0}  clip
+        #1702 TEXT 'DR'  21x20  size[hug/hug]  font=Inter Bold 15/20  color=#111111 {cor/texto}  text="DR"
+      #1703 FRAME 't'  218x72  size[fill/hug]  layout=vertical gap=2 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #1704 TEXT 'Diego Ruas'  218x30  size[fill/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="Diego Ruas"
+        #1705 TEXT 'Fragata · no inPel Hub desde nov 2026'  218x40  size[fill/hug]  font=Inter Regular 15/20  color=#4A4A57 {cor/suave}  text="Fragata · no inPel Hub desde nov 2026"
+      #1706 FRAME 'btn/editar-perfil'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center {cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [24.0, 24.0, 24.0, 24.0], "smoothing": 0.0}  clip
+        #1707 ICON ic_edit_4.xml  22x22  tint=#0000FE
+    #1709 FRAME 'numeros'  358x76  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #1710 FRAME 'n1'  112.667x76  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#FFF0D4 {cor/laranja-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  clip
+        #1711 TEXT '3'  17x32  size[hug/hug]  font=Poppins Bold 28/32  color=#111111 {cor/texto}  text="3"
+        #1712 TEXT 'encontros'  88.667x20  size[fill/hug]  font=Inter Medium 14/20  color=#111111 {cor/texto}  text="encontros"
+      #1713 FRAME 'n2'  112.667x76  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#FFE3F1 {cor/rosa-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  clip
+        #1714 TEXT '2'  16x32  size[hug/hug]  font=Poppins Bold 28/32  color=#111111 {cor/texto}  text="2"
+        #1715 TEXT 'ideias'  88.667x20  size[fill/hug]  font=Inter Medium 14/20  color=#111111 {cor/texto}  text="ideias"
+      #1716 FRAME 'n3'  112.667x76  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#E4F7DF {cor/verde-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  clip
+        #1717 TEXT '14'  30x32  size[hug/hug]  font=Poppins Bold 28/32  color=#111111 {cor/texto}  text="14"
+        #1718 TEXT 'curtidas'  88.667x20  size[fill/hug]  font=Inter Medium 14/20  color=#111111 {cor/texto}  text="curtidas"
+    #1719 FRAME 'proximo'  358x146  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi  clip
+      #1720 TEXT 'Seu próximo encontro'  324x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {cor/texto}  text="Seu próximo encontro"
+      #1721 FRAME 'btn/proximo-evento'  324x76  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip  ON onClick -> navigate 139 "02 Agenda · você vai" [dissolve]
+        #1722 FRAME 'data'  60x76  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [8.0, 8.0, 8.0, 8.0], "smoothing": 0.0}  clip
+          #1723 TEXT 'DEZ'  27x16  size[hug/hug]  font=Inter Semi Bold 13/16 ls=4percent  color=#4A4A57 {cor/suave}  text="DEZ"
+          #1724 TEXT '10'  27x30  size[hug/hug]  font=Poppins Bold 26/30  color=#0000FE {cor/primaria}  text="10"
+          #1725 TEXT 'QUI'  25x16  size[hug/hug]  font=Inter Semi Bold 13/16 ls=4percent  color=#4A4A57 {cor/suave}  text="QUI"
+        #1726 FRAME 't'  252x68  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+          #1727 TEXT 'Café com inovação: o que é o inPel?'  252x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Café com inovação: o que é o inPel?"
+          #1728 FRAME 'ok'  235x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center  clip
             #1729 ICON ic_check_circle_2.xml  18x18  tint=#0F5A00
-            #1731 TEXT "Você vai · Mercado Público, 19h"  211x20  size[hug/hug]  font=Inter Medium 14/20  color=#0F5A00 {var:cor/verde-escuro}  text="Você vai · Mercado Público, 19h"
-    #1732 FRAME "minhas-ideias"  358x144  size[fill/hug]  layout=vertical gap=8 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  stroke=#E6E6EE {var:cor/borda-cartao} w1   radius=20  dropShadow(#111111@0.039 off[0.0, 1.0] blur2 spread0)  dropShadow(#111111@0.051 off[0.0, 6.0] blur16 spread0)  clip
-      #1733 FRAME "cab"  324x44  size[fill/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=spaceBetween cross=center  clip
-        #1734 TEXT "Suas ideias"  232x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {var:cor/texto}  autoresize=height  text="Suas ideias"
-        #1735 FRAME "btn/ver-ideias-perfil"  92x44  size[hug/fixed]  layout=horizontal gap=2 pad[t0 r0 b0 l0] main=min cross=center  clip  ON onClick -> navigate 650 "08 Ideias da cidade" [dissolve ]
-          #1736 TEXT "Ver todas"  70x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#0000FE {var:cor/primaria}  text="Ver todas"
+            #1731 TEXT 'Você vai · Mercado Público, 19h'  211x20  size[hug/hug]  font=Inter Medium 14/20  color=#0F5A00 {cor/verde-escuro}  text="Você vai · Mercado Público, 19h"
+    #1732 FRAME 'minhas-ideias'  358x144  size[fill/hug]  layout=vertical gap=8 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi  clip
+      #1733 FRAME 'cab'  324x44  size[fill/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=spaceBetween cross=center  clip
+        #1734 TEXT 'Suas ideias'  232x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {cor/texto}  text="Suas ideias"
+        #1735 FRAME 'btn/ver-ideias-perfil'  92x44  size[hug/fixed]  layout=horizontal gap=2 pad[t0 r0 b0 l0] main=min cross=center  clip  ON onClick -> navigate 650 "08 Ideias da cidade" [dissolve]
+          #1736 TEXT 'Ver todas'  70x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#0000FE {cor/primaria}  text="Ver todas"
           #1737 ICON ic_chevron_right.xml  20x20  tint=#0000FE
-      #1739 FRAME "ideia"  324x58  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #1740 TEXT "Visitas de escolas ao Parque Tecnológico"  324x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {var:cor/texto}  autoresize=height  text="Visitas de escolas ao Parque Tecnológico"
-        #1741 FRAME "m"  196x28  size[hug/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
-          #1742 FRAME "status"  112x28  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r12 b0 l10] main=min cross=center  fill=#FFF7CC {var:cor/amarelo-suave}  radius=14  clip
+      #1739 FRAME 'ideia'  324x58  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #1740 TEXT 'Visitas de escolas ao Parque Tecnológico'  324x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Visitas de escolas ao Parque Tecnológico"
+        #1741 FRAME 'm'  196x28  size[hug/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
+          #1742 FRAME 'status'  112x28  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r12 b0 l10] main=min cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [14.0, 14.0, 14.0, 14.0], "smoothing": 0.0}  clip
             #1743 ICON ic_schedule_2.xml  16x16  tint=#111111
-            #1745 TEXT "Em análise"  68x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#111111 {var:cor/texto}  text="Em análise"
-          #1746 FRAME "c"  72x20  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
+            #1745 TEXT 'Em análise'  68x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#111111 {cor/texto}  text="Em análise"
+          #1746 FRAME 'c'  72x20  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
             #1747 ICON ic_favorite_6.xml  18x18  tint=#FF0188
-            #1749 TEXT "12"  15x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {var:cor/texto}  text="12"
-            #1750 ICON ic_chat_bubble_2.xml  18x18  tint=#4A4A57
-            #1752 TEXT "3"  9x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {var:cor/suave}  text="3"
-    #1753 FRAME "preferencias"  358x277  size[fill/hug]  layout=vertical gap=0 pad[t16 r16 b8 l16] main=min cross=min  fill=#FFFFFF {var:cor/superficie}  stroke=#E6E6EE {var:cor/borda-cartao} w1   radius=20  dropShadow(#111111@0.039 off[0.0, 1.0] blur2 spread0)  dropShadow(#111111@0.051 off[0.0, 6.0] blur16 spread0)  clip
-      #1754 TEXT "Preferências"  324x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {var:cor/texto}  autoresize=height  text="Preferências"
-      #1755 FRAME "btn/bairro"  324x56  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
+            #1749 TEXT '12'  15x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="12"
+            #1750 ICON ic_chat_bubble_4.xml  18x18  tint=#4A4A57
+            #1752 TEXT '3'  9x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {cor/suave}  text="3"
+    #1753 FRAME 'preferencias'  358x277  size[fill/hug]  layout=vertical gap=0 pad[t16 r16 b8 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi  clip
+      #1754 TEXT 'Preferências'  324x24  size[fill/hug]  font=Inter Semi Bold 18/24  color=#111111 {cor/texto}  text="Preferências"
+      #1755 FRAME 'btn/bairro'  324x56  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
         #1756 ICON ic_location_on_2.xml  24x24  tint=#111111
-        #1758 TEXT "Bairro"  194x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Bairro"
-        #1759 FRAME "v"  82x24  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
-          #1760 TEXT "Fragata"  58x24  size[hug/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  text="Fragata"
+        #1758 TEXT 'Bairro'  194x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {cor/texto}  text="Bairro"
+        #1759 FRAME 'v'  82x24  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
+          #1760 TEXT 'Fragata'  58x24  size[hug/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="Fragata"
           #1761 ICON ic_chevron_right.xml  20x20  tint=#4A4A57
-      #1763 FRAME "div"  324x1  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {var:cor/borda-cartao}  clip
-      #1764 FRAME "btn/interesses"  324x56  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #1763 FRAME 'div'  324x1  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  clip
+      #1764 FRAME 'btn/interesses'  324x56  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
         #1765 ICON ic_interests.xml  24x24  tint=#111111
-        #1767 TEXT "Interesses"  242x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Interesses"
-        #1768 FRAME "v"  34x24  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
-          #1769 TEXT "2"  10x24  size[hug/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  text="2"
+        #1767 TEXT 'Interesses'  242x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {cor/texto}  text="Interesses"
+        #1768 FRAME 'v'  34x24  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
+          #1769 TEXT '2'  10x24  size[hug/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="2"
           #1770 ICON ic_chevron_right.xml  20x20  tint=#4A4A57
-      #1772 FRAME "div"  324x1  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {var:cor/borda-cartao}  clip
-      #1773 FRAME "avisos"  324x56  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #1772 FRAME 'div'  324x1  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  clip
+      #1773 FRAME 'avisos'  324x56  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
         #1774 ICON ic_notifications.xml  24x24  tint=#111111
-        #1776 TEXT "Avisos pelo WhatsApp"  224x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Avisos pelo WhatsApp"
-        #1777 FRAME "toggle"  52x32  fill=#0000FE {var:cor/primaria}  radius=16  clip
-          #1778 FRAME "knob"  24x24  at(24,4)  fill=#FFFFFF  radius=12  clip
-      #1779 FRAME "div"  324x1  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {var:cor/borda-cartao}  clip
-      #1780 FRAME "btn/texto"  324x56  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
+        #1776 TEXT 'Avisos pelo WhatsApp'  224x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {cor/texto}  text="Avisos pelo WhatsApp"
+        #1777 FRAME 'toggle'  52x32  fill=#0000FE {cor/primaria}  radius={"radii": [16.0, 16.0, 16.0, 16.0], "smoothing": 0.0}  clip
+          #1778 FRAME 'knob'  24x24  fill=#FFFFFF  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #1779 FRAME 'div'  324x1  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  clip
+      #1780 FRAME 'btn/texto'  324x56  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center  clip
         #1781 ICON ic_format_size.xml  24x24  tint=#111111
-        #1783 TEXT "Tamanho do texto"  196x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {var:cor/texto}  autoresize=height  text="Tamanho do texto"
-        #1784 FRAME "v"  80x24  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
-          #1785 TEXT "Grande"  56x24  size[hug/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  text="Grande"
+        #1783 TEXT 'Tamanho do texto'  196x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {cor/texto}  text="Tamanho do texto"
+        #1784 FRAME 'v'  80x24  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center  clip
+          #1785 TEXT 'Grande'  56x24  size[hug/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="Grande"
           #1786 ICON ic_chevron_right.xml  20x20  tint=#4A4A57
-    #1788 FRAME "sem-cadastro"  358x192  size[fill/hug]  layout=vertical gap=10 pad[t16 r16 b16 l16] main=min cross=min  fill=#E8E8FF {var:cor/primaria-suave}  radius=20  clip
-      #1789 FRAME "t"  326x44  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
-        #1790 ICON ic_smartphone.xml  22x22  tint=#111111
-        #1792 TEXT "Sem cadastro: seus dados ficam neste celular."  294x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {var:cor/texto}  autoresize=height  text="Sem cadastro: seus dados ficam neste celular."
-      #1793 TEXT "Quer usar em outro aparelho? Crie uma conta só com seu WhatsApp."  326x44  size[fill/hug]  font=Inter Regular 15/22  color=#111111 {var:cor/texto}  autoresize=height  text="Quer usar em outro aparelho? Crie uma conta só com seu WhatsApp."
-      #1794 FRAME "btn/salvar-conta"  326x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#0000FE {var:cor/primaria} w1.5 inside  radius=12  clip  ON onClick -> navigate 1801 "00d Criar conta (opcional)" [push left]
-        #1795 ICON ic_smartphone_2.xml  20x20  tint=#0000FE
-        #1797 TEXT "Salvar em outro aparelho"  194x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {var:cor/primaria}  text="Salvar em outro aparelho"
-  #1798 FRAME "home-indicator"  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
-    #1799 FRAME "barra"  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {var:cor/texto}  radius=3  clip
+    #1788 FRAME 'sem-cadastro'  358x192  size[fill/hug]  layout=vertical gap=10 pad[t16 r16 b16 l16] main=min cross=min  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  clip
+      #1789 FRAME 't'  326x44  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=min  clip
+        #1790 ICON ic_smartphone_3.xml  22x22  tint=#111111
+        #1792 TEXT 'Sua conta guarda seus encontros, ideias e curtidas.'  294x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Sua conta guarda seus encontros, ideias e curtidas."
+      #1793 TEXT 'Em outro aparelho, entre com o mesmo WhatsApp.'  326x44  size[fill/hug]  font=Inter Regular 15/22  color=#111111 {cor/texto}  text="Em outro aparelho, entre com o mesmo WhatsApp."
+      #1794 FRAME 'btn/salvar-conta'  326x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip  ON onClick -> navigate 1801 "00d Criar conta" [push]
+        #1795 ICON ic_smartphone_4.xml  20x20  tint=#0000FE
+        #1797 TEXT 'Salvar em outro aparelho'  194x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Salvar em outro aparelho"
+  #1798 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #1799 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

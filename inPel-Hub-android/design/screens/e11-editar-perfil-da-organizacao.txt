@@ -1,0 +1,36 @@
+#4536 FRAME 'E11 Editar perfil da organização'  390x844  at(900,5400)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #4537 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #4538 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #4539 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #4540 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #4541 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #4543 TEXT 'Editar perfil'  119x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Editar perfil"
+  #4822 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=12 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #4823 FRAME 'linha-logo'  342x88  size[fill/hug]  layout=horizontal gap=16 pad[t0 r0 b0 l0] main=min cross=center
+      #4824 FRAME 'logo'  88x88  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_logo  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  clip
+      #4825 FRAME 'textos'  238x44  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min
+        #4826 TEXT 'Logo'  238x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Logo"
+        #4827 TEXT 'JPG ou PNG, até 5 MB.'  238x18  size[fill/hug]  font=Inter Regular 13/18  color=#4A4A57 {cor/suave}  text="JPG ou PNG, até 5 MB."
+    #4832 FRAME 'rotulo'  342x24  size[fill/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center
+      #4833 TEXT 'Fotos'  45x24  size[hug/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Fotos"
+      #4834 FRAME 'sp'  274x24  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+      #4835 TEXT '3/5'  23x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="3/5"
+    #4836 FRAME 'fotos'  342x224  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min wrap
+      #4837 FRAME 'foto-1'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_1  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4841 FRAME 'foto-2'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_2  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4845 FRAME 'foto-3'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_3  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4849 FRAME 'btn/adicionar-foto'  108x108  layout=vertical gap=4 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave,cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 4581 "E11b Editar perfil · fotos adicionadas" [smartAnimate]
+        #4850 ICON ic_add_photo_alternate.xml  24x24  tint=#0000FE
+        #4852 TEXT 'Adicionar'  61x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#0000FE {cor/primaria}  align=center  text="Adicionar"
+    #4853 FRAME 'campo/sobre'  342x120  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4854 TEXT 'Sobre a organização'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Sobre a organização"
+      #4855 FRAME 'campo'  342x88  size[fill/fixed]  layout=horizontal gap=8 pad[t14 r16 b14 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #4856 TEXT 'Empresa de tecnologia de Pelotas, parcei'  307x72  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Empresa de tecnologia de Pelotas, parceira do inPel. Recebe visitas e hospeda ideias da cidade."
+    #4857 TEXT 'Fotos e texto passam por revisão antes d'  342x36  size[fill/hug]  font=Inter Regular 13/18  color=#4A4A57 {cor/suave}  text="Fotos e texto passam por revisão antes de aparecer no perfil público."
+    #4858 FRAME 'sp'  342x24  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #4859 FRAME 'btn/salvar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2981 "E10 Perfil da organização" [push]
+      #4860 TEXT 'Salvar'  49x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Salvar"
+    #4861 FRAME 'btn/cancelar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> back [push]
+      #4862 TEXT 'Cancelar'  70x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Cancelar"
+  #4579 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #4580 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

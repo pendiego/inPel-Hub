@@ -1,0 +1,24 @@
+#4251 FRAME 'EM2 Editar mensagem (Laboratório)'  390x844  at(2700,4500)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #4252 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #4253 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #4254 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #4255 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #4256 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #4436 TEXT 'titulo-topo'  184x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Editar mensagem"
+  #4419 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #4420 FRAME 'rotulo'  342x24  size[fill/hug]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center
+      #4421 TEXT 'Mensagem'  86x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Mensagem"
+      #4422 FRAME 'sp'  199x24  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+      #4423 TEXT '228/280'  57x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="228/280"
+    #4424 FRAME 'campo-mensagem'  342x220  size[fill/fixed]  layout=horizontal gap=0 pad[t14 r16 b14 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/primaria}  stroke=#0000FE w2  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+      #4425 TEXT 'Oi! Vai ter um encontro aberto sobre ino'  306x144  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Oi! Vai ter um encontro aberto sobre inovação em Pelotas: Laboratório aberto no Parque Tecnológico, sábado (12/12), 10h, no Parque Tecnológico. É de graça. Entre no inPel Hub com seu WhatsApp para ir. Vamos juntos? Te espero lá!"
+    #4426 FRAME 'aviso'  342x116  size[fill/hug]  layout=horizontal gap=12 pad[t14 r16 b14 l16] main=min cross=min  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+      #4427 ICON ic_info.xml  20x20  tint=#0000FE
+      #4429 TEXT 'O link do evento entra no fim da mensage'  278x88  size[fill/hug]  font=Inter Medium 15/22  color=#111111 {cor/texto}  text="O link do evento entra no fim da mensagem. A edição é simulada no protótipo: o texto já aparece com um complemento."
+    #4430 FRAME 'sp'  342x160  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #4431 FRAME 'btn/salvar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 4284 "E9c2 Convidar · Laboratório (mensagem editada)" [push]
+      #4432 TEXT 'Salvar'  49x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Salvar"
+    #4433 FRAME 'btn/cancelar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> back [push]
+      #4434 TEXT 'Cancelar'  70x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Cancelar"
+  #4282 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #4283 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

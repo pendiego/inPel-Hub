@@ -1,0 +1,46 @@
+#3470 FRAME 'E6b Ideia · detalhe'  390x844  at(2250,3400)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #3471 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #3472 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #3473 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #3474 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #3475 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #3477 TEXT 'Ideia'  52x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Ideia"
+  #3684 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #3685 FRAME 'cabecalho'  342x42  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center
+      #3686 FRAME 'avatar'  40x40  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}
+        #3687 TEXT 'MS'  40x20  size[fill/hug]  font=Inter Bold 14/20  color=#8A4B00 {cor/laranja-escuro}  align=center  text="MS"
+      #3688 FRAME 'autor'  174x42  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+        #3689 TEXT 'Maria Silva'  174x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Maria Silva"
+        #3690 TEXT 'Três Vendas · há 2 dias'  174x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Três Vendas · há 2 dias"
+      #3691 FRAME 'tag/Sem anfitrião'  104x28  size[hug/hug]  layout=horizontal gap=4 pad[t6 r10 b6 l10] main=min cross=center  fill=#FFF0D4 {cor/laranja-suave}  radius={"radii": [14.0, 14.0, 14.0, 14.0], "smoothing": 0.0}
+        #3692 TEXT 'Sem anfitrião'  84x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#8A4B00 {cor/laranja-escuro}  text="Sem anfitrião"
+    #3693 TEXT 'Laboratório aberto no Parque Tecnológico'  342x60  size[fill/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+    #3694 TEXT 'Moradores testam protótipos das startups'  342x72  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="Moradores testam protótipos das startups. Um sábado por mês, com startups do Parque e da incubadora Conectar."
+    #3695 FRAME 'contagem'  88x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center
+      #3696 ICON ic_favorite_7.xml  18x18  tint=#FF0188
+      #3698 TEXT '48'  19x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="48"
+      #3699 ICON ic_chat_bubble_5.xml  18x18  tint=#4A4A57
+      #3701 TEXT '12'  15x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="12"
+    #3702 TEXT 'Comentários (12)'  342x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Comentários (12)"
+    #3703 FRAME 'comentario'  342x70  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+      #3704 FRAME 'avatar'  40x40  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E4F7DF {cor/verde-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}
+        #3705 TEXT 'RC'  40x20  size[fill/hug]  font=Inter Bold 14/20  color=#0F5A00 {cor/verde-escuro}  align=center  text="RC"
+      #3706 FRAME 'corpo'  290x70  size[fill/hug]  layout=vertical gap=2 pad[t0 r0 b0 l0] main=min cross=min
+        #3707 FRAME 'autor'  290x20  size[fill/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min
+          #3708 TEXT 'Rita Costa'  69x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="Rita Costa"
+          #3709 TEXT '· há 1 dia'  58x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="· há 1 dia"
+        #3710 TEXT 'Eu iria! Nunca entrei no Parque e nem se'  290x48  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Eu iria! Nunca entrei no Parque e nem sei o que fazem lá dentro."
+    #3711 FRAME 'comentario'  342x70  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+      #3712 FRAME 'avatar'  40x40  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}
+        #3713 TEXT 'PS'  40x20  size[fill/hug]  font=Inter Bold 14/20  color=#0000FE {cor/primaria}  align=center  text="PS"
+      #3714 FRAME 'corpo'  290x70  size[fill/hug]  layout=vertical gap=2 pad[t0 r0 b0 l0] main=min cross=min
+        #3715 FRAME 'autor'  290x20  size[fill/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min
+          #3716 TEXT 'Paulo Souza'  84x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="Paulo Souza"
+          #3717 TEXT '· há 1 dia'  58x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="· há 1 dia"
+        #3718 TEXT 'Dá para chamar escolas públicas também.'  290x48  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Dá para chamar escolas públicas também."
+    #3719 FRAME 'sp'  342x166  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #3720 FRAME 'btn/hospedar-esta'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2094 "E7 Hospedar ideia" [push]
+      #3721 ICON ic_lightbulb_5.xml  20x20  tint=#FFFFFF
+      #3723 TEXT 'Hospedar esta ideia'  154x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Hospedar esta ideia"
+  #3535 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #3536 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

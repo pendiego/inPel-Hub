@@ -1,0 +1,23 @@
+#2948 FRAME 'E1b Entrar na organização'  390x844  at(5400,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #2949 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #2950 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #2951 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #2952 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #2953 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #3162 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=center  clip
+    #3340 FRAME 'selo'  72x72  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [36.0, 36.0, 36.0, 36.0], "smoothing": 0.0}
+      #3341 ICON ic_apartment.xml  36x36  tint=#0000FE
+    #3166 TEXT 'Entrar na organização'  342x76  size[fill/hug]  font=Poppins Bold 32/38  color=#111111 {cor/texto}  align=center  text="Entrar na organização"
+    #3167 TEXT 'Digite o WhatsApp do responsável cadastr'  342x72  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  align=center  text="Digite o WhatsApp do responsável cadastrado. Enviamos um código para confirmar."
+    #3168 FRAME 'campo/WhatsApp do responsá'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #3169 TEXT 'WhatsApp do responsável'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="WhatsApp do responsável"
+      #3170 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #3171 TEXT '(53) 9 0000-0000'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="(53) 9 0000-0000"
+    #3172 FRAME 'sp'  342x200  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #3173 FRAME 'btn/receber-codigo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3047 "E1c Código da organização" [push]
+      #3174 ICON ic_send_5.xml  20x20  tint=#FFFFFF
+      #3176 TEXT 'Receber código no WhatsApp'  231x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Receber código no WhatsApp"
+    #3177 FRAME 'btn/cadastrar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 1919 "E2 Dados da organização" [push]
+      #3178 TEXT 'Cadastrar organização'  176x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Cadastrar organização"
+  #2979 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #2980 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

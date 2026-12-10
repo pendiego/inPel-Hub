@@ -1,0 +1,35 @@
+#3259 FRAME 'E9f Código (convite)'  390x844  at(8100,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #3260 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #3261 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #3262 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #3263 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #3264 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #3266 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=center  clip
+    #3267 FRAME 'selo'  72x72  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [36.0, 36.0, 36.0, 36.0], "smoothing": 0.0}  clip
+      #3268 ICON ic_icon_3.xml  32x32  tint=#0000FE
+    #3270 TEXT 'Digite o código'  342x38  size[fill/hug]  font=Poppins Bold 32/38  color=#111111 {cor/texto}  align=center  text="Digite o código"
+    #3271 TEXT 'Enviamos 6 números para o WhatsApp (53) 99123-4567.'  342x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  align=center  text="Enviamos 6 números para o WhatsApp\n(53) 99123-4567."
+    #3272 FRAME 'codigo'  328x56  size[hug/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #3273 FRAME 'digito'  48x56  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+        #3274 TEXT '4'  17x30  size[hug/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="4"
+      #3275 FRAME 'digito'  48x56  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+        #3276 TEXT '8'  16x30  size[hug/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="8"
+      #3277 FRAME 'digito'  48x56  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+        #3278 TEXT '2'  14x30  size[hug/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="2"
+      #3279 FRAME 'digito'  48x56  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+        #3334 TEXT '1'  10x30  size[hug/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="1"
+      #3280 FRAME 'digito'  48x56  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+        #3335 TEXT '9'  15x30  size[hug/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="9"
+      #3281 FRAME 'digito'  48x56  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+        #3336 TEXT '6'  16x30  size[hug/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="6"
+    #3282 FRAME 'btn/reenviar'  181x44  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #3283 TEXT 'Reenviar código em 0:45'  181x22  size[hug/hug]  font=Inter Semi Bold 15/22  color=#4A4A57 {cor/suave}  text="Reenviar código em 0:45"
+    #3284 FRAME 'sp'  342x262  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #3285 FRAME 'btn/confirmar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip  ON onClick -> navigate 2685 "E9b Agenda · você vai (organizado por)" [push]
+      #3286 ICON ic_check_2.xml  20x20  tint=#FFFFFF
+      #3288 TEXT 'Confirmar e entrar'  143x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Confirmar e entrar"
+    #3289 FRAME 'nota'  364x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #3290 ICON ic_icon_2.xml  18x18  tint=#0F5A00
+      #3292 TEXT 'Usamos seu número só para entrar. Nada de spam.'  340x20  size[hug/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Usamos seu número só para entrar. Nada de spam."
+  #3293 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #3294 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

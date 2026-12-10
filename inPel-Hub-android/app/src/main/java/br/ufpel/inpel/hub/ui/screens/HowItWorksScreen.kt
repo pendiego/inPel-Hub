@@ -25,8 +25,8 @@ import br.ufpel.inpel.hub.nav.AppState
 import br.ufpel.inpel.hub.nav.Screen
 import br.ufpel.inpel.hub.ui.components.HomeIndicatorSpacer
 import br.ufpel.inpel.hub.ui.components.InpelIcon
+import br.ufpel.inpel.hub.ui.components.OnboardingEnterBar
 import br.ufpel.inpel.hub.ui.components.OnboardingFooter
-import br.ufpel.inpel.hub.ui.components.OnboardingSkipBar
 import br.ufpel.inpel.hub.ui.components.StatusBarSpacer
 import br.ufpel.inpel.hub.ui.components.centered
 import br.ufpel.inpel.hub.ui.theme.InpelColors
@@ -37,7 +37,7 @@ import br.ufpel.inpel.hub.ui.theme.poppins
 fun HowItWorksScreen(state: AppState) {
     Column(Modifier.fillMaxSize().background(InpelColors.fundo)) {
         StatusBarSpacer()
-        OnboardingSkipBar { state.finishOnboarding() }
+        OnboardingEnterBar(onSkip = { state.navigate(Screen.Personalize) }) { state.navigate(Screen.SignIn) }
         Column(
             Modifier.weight(1f).fillMaxWidth().padding(horizontal = 24.dp),
             verticalArrangement = Arrangement.spacedBy(24.dp),
@@ -47,7 +47,10 @@ fun HowItWorksScreen(state: AppState) {
                 modifier = Modifier.fillMaxWidth(),
                 style = poppins(28.sp, 32.sp, InpelColors.texto, (-0.01).em).centered(),
             )
-            Feature(R.drawable.ic_calendar_month_3, InpelColors.laranjaSuave, "Agenda aberta", "Encontros de inovação abertos a qualquer pessoa. É só aparecer.")
+            Feature(
+                R.drawable.ic_calendar_month_5, InpelColors.laranjaSuave, "Agenda aberta",
+                "Encontros de inovação abertos a qualquer pessoa. Entre com sua conta e apareça.",
+            )
             Feature(R.drawable.ic_person_add_2, InpelColors.rosaSuave, "Convide alguém", "Mande o convite pelo WhatsApp, link ou QR code.")
             Feature(R.drawable.ic_monitoring, InpelColors.verdeSuave, "Veja o que saiu", "Depois de cada encontro: quem veio, ideias e decisões.")
             Feature(R.drawable.ic_lightbulb, InpelColors.amareloSuave, "Ideias da cidade", "Proponha, curta e comente ideias para Pelotas.")

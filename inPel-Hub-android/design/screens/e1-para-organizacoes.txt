@@ -1,0 +1,33 @@
+#1884 FRAME 'E1 Para organizações'  390x844  at(0,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #1885 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #1886 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #1887 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #1888 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #1889 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #2200 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=center  clip
+    #3337 FRAME 'selo'  72x72  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [36.0, 36.0, 36.0, 36.0], "smoothing": 0.0}
+      #3338 ICON ic_apartment.xml  36x36  tint=#0000FE
+    #2204 TEXT 'Sua organização'  342x38  size[fill/hug]  font=Poppins Bold 32/38  color=#111111 {cor/texto}  align=center  text="Sua organização"
+    #2205 TEXT 'Para empresas, universidades e instituiç'  342x72  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  align=center  text="Para empresas, universidades e instituições envolvidas com o inPel. Anuncie eventos e hospede ideias."
+    #2206 FRAME 'cartao/acesso'  342x208  size[fill/hug]  layout=vertical gap=10 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #2207 TEXT 'Como funciona o acesso'  308x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Como funciona o acesso"
+      #2208 FRAME 'linha-1'  308x24  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #2209 ICON ic_id_card.xml  24x24  tint=#0000FE
+        #2211 TEXT 'Cadastro com CNPJ'  272x24  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {cor/texto}  text="Cadastro com CNPJ"
+      #2212 FRAME 'linha-2'  308x48  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #2213 ICON ic_verified_5.xml  24x24  tint=#0000FE
+        #2215 TEXT 'Aprovação do inPel e do Parque Tecnológi'  272x48  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {cor/texto}  text="Aprovação do inPel e do Parque Tecnológico"
+      #2216 FRAME 'linha-3'  308x48  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #2217 ICON ic_event.xml  24x24  tint=#0000FE
+        #2219 TEXT 'Depois, hospede ideias e crie eventos'  272x48  size[fill/hug]  font=Inter Medium 16/24  color=#111111 {cor/texto}  text="Depois, hospede ideias e crie eventos"
+    #2220 FRAME 'aviso'  342x94  size[fill/hug]  layout=horizontal gap=12 pad[t14 r16 b14 l16] main=min cross=min  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+      #2221 ICON ic_shield.xml  20x20  tint=#0000FE
+      #2223 TEXT 'Cidadãos e organizações entram com conta. Organizações preci'  278x66  size[fill/hug]  font=Inter Medium 15/22  color=#111111 {cor/texto}  text="Cidadãos e organizações entram com conta. Organizações precisam de cadastro aprovado."
+    #2224 FRAME 'sp'  342x4  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #2225 FRAME 'btn/cadastrar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 1919 "E2 Dados da organização" [push]
+      #2226 ICON ic_add.xml  20x20  tint=#FFFFFF
+      #2228 TEXT 'Cadastrar organização'  176x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Cadastrar organização"
+    #2229 FRAME 'btn/ja-tenho'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2948 "E1b Entrar na organização" [push]
+      #2230 TEXT 'Já tenho cadastro'  139x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Já tenho cadastro"
+  #1917 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #1918 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

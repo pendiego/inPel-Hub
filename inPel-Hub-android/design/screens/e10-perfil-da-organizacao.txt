@@ -1,0 +1,39 @@
+#2981 FRAME 'E10 Perfil da organização'  390x844  at(7200,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #2982 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #2983 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #2984 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #2985 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #2986 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #3228 TEXT 'titulo-topo'  218x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Perfil da organização"
+  #4908 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #4909 FRAME 'cabecalho-org'  342x72  size[fill/hug]  layout=horizontal gap=14 pad[t0 r0 b0 l0] main=min cross=center
+      #4910 FRAME 'logo'  72x72  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_logo  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  clip
+      #4912 FRAME 'info'  256x52  size[fill/hug]  layout=vertical gap=2 pad[t0 r0 b0 l0] main=min cross=min
+        #4913 FRAME 'nome'  88x30  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center
+          #4914 TEXT 'Hut8'  60x30  size[hug/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="Hut8"
+          #4915 ICON ic_verified_3.xml  22x22  tint=#0000FE
+        #4917 TEXT 'Residente do Parque Tecnológico'  256x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Residente do Parque Tecnológico"
+    #4918 TEXT 'Empresa de tecnologia de Pelotas, parcei'  342x72  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="Empresa de tecnologia de Pelotas, parceira do inPel. Recebe visitas e hospeda ideias da cidade."
+    #4919 TEXT 'Fotos'  342x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Fotos"
+    #4920 FRAME 'fotos'  342x108  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4921 FRAME 'foto-1'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_1  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4922 FRAME 'foto-2'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_2  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+      #4923 FRAME 'foto-3'  108x108  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  fill-over=image:R.drawable.org_foto_3  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip
+    #4924 FRAME 'cartao/proximo'  342x146  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #4925 TEXT 'Próximo evento'  308x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Próximo evento"
+      #4926 FRAME 'evento'  308x76  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #4927 FRAME 'data'  60x76  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [8.0, 8.0, 8.0, 8.0], "smoothing": 0.0}
+          #4928 TEXT 'DEZ'  60x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  align=center  text="DEZ"
+          #4929 TEXT '12'  60x30  size[fill/hug]  font=Poppins Bold 26/30  color=#0000FE {cor/primaria}  align=center  text="12"
+          #4930 TEXT 'SÁB'  60x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  align=center  text="SÁB"
+        #4931 FRAME 'info'  236x70  size[fill/hug]  layout=vertical gap=6 pad[t0 r0 b0 l0] main=min cross=min
+          #4932 TEXT 'Laboratório aberto no Parque Tecnológico'  236x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+          #4933 TEXT 'Parque Tecnológico · 10h às 12h'  236x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Parque Tecnológico · 10h às 12h"
+    #4934 FRAME 'cartao/ideia'  342x146  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #4935 TEXT 'Ideia hospedada'  308x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Ideia hospedada"
+      #4936 TEXT 'Laboratório aberto no Parque Tecnológico'  308x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+      #4937 FRAME 'origem'  308x20  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center
+        #4938 ICON ic_lightbulb_4.xml  18x18  tint=#0000FE
+        #4940 TEXT 'Ideia de Maria Silva · 48 curtidas'  282x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Ideia de Maria Silva · 48 curtidas"
+  #3012 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #3013 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

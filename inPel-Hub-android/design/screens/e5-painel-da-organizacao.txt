@@ -1,0 +1,53 @@
+#2024 FRAME 'E5 Painel da organização'  390x844  at(1800,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #2025 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #2026 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #2027 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l24] main=min cross=center  clip
+    #2390 TEXT 'titulo-topo'  230x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Painel da organização"
+    #3229 FRAME 'sp'  81x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #3230 FRAME 'btn/sair'  55x44  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r12 b0 l12] main=center cross=center  clip  ON onClick -> navigate 1884 "E1 Para organizações" [push]
+      #3231 TEXT 'Sair'  31x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Sair"
+  #2339 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #2340 FRAME 'cabecalho-org'  342x72  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=center
+      #2341 FRAME 'avatar-org'  64x64  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [16.0, 16.0, 16.0, 16.0], "smoothing": 0.0}
+        #2342 TEXT 'H8'  64x28  size[fill/hug]  font=Poppins Bold 22/28  color=#0000FE {cor/primaria}  align=center  text="H8"
+      #2343 FRAME 'info'  210x72  size[fill/hug]  layout=vertical gap=2 pad[t0 r0 b0 l0] main=min cross=min
+        #2344 FRAME 'nome'  88x30  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center
+          #2345 TEXT 'Hut8'  60x30  size[hug/hug]  font=Poppins Bold 24/30  color=#111111 {cor/texto}  text="Hut8"
+          #2346 ICON ic_verified_3.xml  22x22  tint=#0000FE
+        #2348 TEXT 'Residente do Parque Tecnológico'  210x40  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Residente do Parque Tecnológico"
+      #4941 FRAME 'btn/editar-perfil'  44x44  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center {cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  ON onClick -> navigate 4536 "E11 Editar perfil da organização" [push]
+        #4942 ICON ic_edit_5.xml  22x22  tint=#0000FE
+    #2353 FRAME 'numeros'  342x74  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #2354 FRAME 'stat'  108.667x74  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#FFF0D4 {cor/laranja-suave}  radius={"radii": [16.0, 16.0, 16.0, 16.0], "smoothing": 0.0}
+        #2355 TEXT '2'  84.667x30  size[fill/hug]  font=Poppins Bold 26/30  color=#111111 {cor/texto}  text="2"
+        #2356 TEXT 'eventos'  84.667x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="eventos"
+      #2357 FRAME 'stat'  108.667x74  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#FFE3F1 {cor/rosa-suave}  radius={"radii": [16.0, 16.0, 16.0, 16.0], "smoothing": 0.0}
+        #2358 TEXT '1'  84.667x30  size[fill/hug]  font=Poppins Bold 26/30  color=#111111 {cor/texto}  text="1"
+        #2359 TEXT 'ideia'  84.667x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="ideia"
+      #2360 FRAME 'stat'  108.667x74  size[fill/hug]  layout=vertical gap=0 pad[t12 r12 b12 l12] main=min cross=min  fill=#E4F7DF {cor/verde-suave}  radius={"radii": [16.0, 16.0, 16.0, 16.0], "smoothing": 0.0}
+        #2361 TEXT '74'  84.667x30  size[fill/hug]  font=Poppins Bold 26/30  color=#111111 {cor/texto}  text="74"
+        #2362 TEXT 'pessoas'  84.667x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="pessoas"
+    #2363 FRAME 'cartao/proximo'  342x174  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #2364 TEXT 'Seu próximo evento'  308x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Seu próximo evento"
+      #2365 FRAME 'evento'  308x104  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #2366 FRAME 'data'  60x76  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [8.0, 8.0, 8.0, 8.0], "smoothing": 0.0}
+          #2367 TEXT 'DEZ'  60x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  align=center  text="DEZ"
+          #2368 TEXT '12'  60x30  size[fill/hug]  font=Poppins Bold 26/30  color=#0000FE {cor/primaria}  align=center  text="12"
+          #2369 TEXT 'SÁB'  60x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  align=center  text="SÁB"
+        #2370 FRAME 'info'  236x104  size[fill/hug]  layout=vertical gap=6 pad[t0 r0 b0 l0] main=min cross=min
+          #2371 FRAME 'tag/Em revisão'  109x28  size[hug/hug]  layout=horizontal gap=4 pad[t6 r10 b6 l10] main=min cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [14.0, 14.0, 14.0, 14.0], "smoothing": 0.0}
+            #2372 ICON ic_hourglass_top.xml  16x16  tint=#8A4B00
+            #2374 TEXT 'Em revisão'  69x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#8A4B00 {cor/laranja-escuro}  text="Em revisão"
+          #2375 TEXT 'Laboratório aberto no Parque Tecnológico'  236x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+          #2376 TEXT 'Parque Tecnológico · 10h às 12h'  236x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Parque Tecnológico · 10h às 12h"
+    #2381 FRAME 'sp'  342x132  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #2382 FRAME 'btn/hospedar-ideia'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2059 "E6 Ideias para hospedar" [push]
+      #2383 ICON ic_lightbulb_5.xml  20x20  tint=#FFFFFF
+      #2385 TEXT 'Hospedar uma ideia'  154x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Hospedar uma ideia"
+    #2386 FRAME 'btn/criar-evento'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/primaria}  stroke=#0000FE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3083 "E7b Criar evento" [push]
+      #2387 ICON ic_add.xml  20x20  tint=#0000FE
+      #2389 TEXT 'Criar evento do zero'  157x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Criar evento do zero"
+    #3232 FRAME 'btn/ver-como-cidadao'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 3014 "00f Entrar" [push]
+      #3233 TEXT 'Entrar como cidadão'  160x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Entrar como cidadão"
+  #2057 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #2058 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

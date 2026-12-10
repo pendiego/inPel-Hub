@@ -1,5 +1,6 @@
 package br.ufpel.inpel.hub.ui.screens
 
+import br.ufpel.inpel.hub.ui.components.popIn
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -25,10 +26,10 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import br.ufpel.inpel.hub.R
-import br.ufpel.inpel.hub.ui.components.strokeInside
 import br.ufpel.inpel.hub.nav.AppState
 import br.ufpel.inpel.hub.nav.Screen
 import br.ufpel.inpel.hub.nav.Transition
+import br.ufpel.inpel.hub.nav.lastProposal
 import br.ufpel.inpel.hub.ui.components.ActionButton
 import br.ufpel.inpel.hub.ui.components.AppBar
 import br.ufpel.inpel.hub.ui.components.InpelIcon
@@ -36,14 +37,18 @@ import br.ufpel.inpel.hub.ui.components.StatusBarSpacer
 import br.ufpel.inpel.hub.ui.components.Tab
 import br.ufpel.inpel.hub.ui.components.TabBar
 import br.ufpel.inpel.hub.ui.components.cardShadow
+import br.ufpel.inpel.hub.ui.components.extraBody
 import br.ufpel.inpel.hub.ui.components.selectIdeasTab
+import br.ufpel.inpel.hub.ui.components.strokeInside
 import br.ufpel.inpel.hub.ui.theme.InpelColors
 import br.ufpel.inpel.hub.ui.theme.inter
 import br.ufpel.inpel.hub.ui.theme.poppins
 
-/** Spec 07: idea sent confirmation. Scroll region keeps the action pair reachable when it overflows. */
+/** Spec 07: idea sent confirmation for [lastProposal]. Scroll region keeps the actions reachable when they overflow. */
 @Composable
 fun IdeaSentScreen(state: AppState) {
+    val proposal = requireNotNull(lastProposal) { "Ideia enviada aberta sem proposta" }
+    val idea = proposal.idea
     val cardShape = RoundedCornerShape(20.dp)
 
     Column(Modifier.fillMaxSize().background(InpelColors.fundo)) {
@@ -63,7 +68,7 @@ fun IdeaSentScreen(state: AppState) {
                 horizontalAlignment = Alignment.CenterHorizontally,
             ) {
                 Box(
-                    Modifier.size(96.dp).clip(CircleShape).background(InpelColors.verdeSuave),
+                    Modifier.popIn().size(96.dp).clip(CircleShape).background(InpelColors.verdeSuave),
                     contentAlignment = Alignment.Center,
                 ) {
                     InpelIcon(R.drawable.ic_check_3, 48.dp, InpelColors.verdeEscuro)
@@ -77,11 +82,7 @@ fun IdeaSentScreen(state: AppState) {
                 )
                 BasicText(
                     "Obrigado! Sua ideia já aparece em Ideias da cidade para as pessoas curtirem e comentarem." +
-                        when (state.sentIdeaReply) {
-                            0 -> " A resposta da equipe chega pelo seu WhatsApp."
-                            1 -> " A resposta da equipe chega pelo seu e-mail."
-                            else -> ""
-                        },
+                        if (proposal.replyLabel.isEmpty()) "" else " A resposta da equipe chega pelo seu ${proposal.replyLabel}.",
                     style = inter(16.sp, 24.sp, FontWeight.Normal, InpelColors.suave).copy(textAlign = TextAlign.Center),
                     modifier = Modifier.fillMaxWidth(),
                 )
@@ -101,33 +102,37 @@ fun IdeaSentScreen(state: AppState) {
                     style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.texto),
                     softWrap = false,
                 )
-                BasicText(
-                    state.sentIdea,
-                    style = inter(16.sp, 24.sp, FontWeight.Normal, InpelColors.texto),
-                )
-                if (state.sentIdeaBairro.isNotEmpty()) {
-                    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                        InpelIcon(R.drawable.ic_location_on, 20.dp, InpelColors.suave)
-                        BasicText(
-                            state.sentIdeaBairro,
-                            style = inter(16.sp, 24.sp, FontWeight.Normal, InpelColors.suave),
-                            softWrap = false,
-                        )
-                    }
+                BasicText(idea.title, style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.texto))
+                idea.extraBody()?.let { BasicText(it, style = inter(16.sp, 24.sp, FontWeight.Normal, InpelColors.texto)) }
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    InpelIcon(R.drawable.ic_location_on, 20.dp, InpelColors.suave)
+                    BasicText(
+                        idea.bairro,
+                        style = inter(16.sp, 24.sp, FontWeight.Normal, InpelColors.suave),
+                        softWrap = false,
+                    )
                 }
             }
-            // Design "espaco" frame: fills leftover height (none here, content overflows), still takes a gap.
-            Spacer(Modifier.height(0.dp))
 
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 ActionButton(
                     label = "Ver ideias da cidade",
-                    icon = R.drawable.ic_forum,
+                    icon = R.drawable.ic_forum_2,
                     container = InpelColors.primaria,
                     contentColor = InpelColors.sobrePrimaria,
                     modifier = Modifier.fillMaxWidth(),
                     hPad = 20.dp,
                     onClick = { state.navigate(Screen.Ideas, Transition.Dissolve) },
+                )
+                ActionButton(
+                    label = "Ver minha ideia",
+                    icon = R.drawable.ic_chat_bubble_3,
+                    container = InpelColors.superficie,
+                    contentColor = InpelColors.primaria,
+                    modifier = Modifier.fillMaxWidth(),
+                    border = InpelColors.primaria,
+                    hPad = 20.dp,
+                    onClick = { state.openIdea(idea.id) },
                 )
                 ActionButton(
                     label = "Propor outra ideia",

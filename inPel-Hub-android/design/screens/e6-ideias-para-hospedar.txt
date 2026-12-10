@@ -1,0 +1,58 @@
+#2059 FRAME 'E6 Ideias para hospedar'  390x844  at(2250,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #2060 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #2061 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #2062 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #2063 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #2064 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #2448 TEXT 'Hospedar uma ideia'  209x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Hospedar uma ideia"
+  #2391 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=12 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #2392 TEXT 'Escolha uma ideia'  342x34  size[fill/hug]  font=Poppins Bold 28/34  color=#111111 {cor/texto}  text="Escolha uma ideia"
+    #2393 TEXT 'Hospede uma ideia da cidade como evento.'  342x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="Hospede uma ideia da cidade como evento. As mais votadas aparecem primeiro."
+    #2394 FRAME 'cartao/ideia-1'  342x170  size[fill/hug]  layout=vertical gap=8 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi  ON onClick -> navigate 3470 "E6b Ideia · detalhe" [push]
+      #2395 FRAME 'autor'  308x28  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center
+        #2396 TEXT 'Maria Silva · Três Vendas'  196x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Maria Silva · Três Vendas"
+        #2397 FRAME 'tag/Sem anfitrião'  104x28  size[hug/hug]  layout=horizontal gap=4 pad[t6 r10 b6 l10] main=min cross=center  fill=#FFF0D4 {cor/laranja-suave}  radius={"radii": [14.0, 14.0, 14.0, 14.0], "smoothing": 0.0}
+          #2398 TEXT 'Sem anfitrião'  84x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#8A4B00 {cor/laranja-escuro}  text="Sem anfitrião"
+      #2399 TEXT 'Laboratório aberto no Parque Tecnológico'  308x48  size[fill/hug]  font=Poppins Bold 18/24  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+      #2400 FRAME 'rodape'  308x44  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center
+        #2401 FRAME 'contagem'  88x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center
+          #2402 ICON ic_favorite_7.xml  18x18  tint=#FF0188
+          #2404 TEXT '48'  19x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="48"
+          #2405 ICON ic_chat_bubble_5.xml  18x18  tint=#4A4A57
+          #2407 TEXT '12'  15x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="12"
+        #2408 FRAME 'sp'  97x44  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+        #2409 FRAME 'btn/hospedar'  107x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r18 b0 l18] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2094 "E7 Hospedar ideia" [push]
+          #2410 TEXT 'Hospedar'  71x22  size[hug/hug]  font=Inter Semi Bold 15/22  color=#FFFFFF {cor/sobre-primaria}  text="Hospedar"
+    #2411 FRAME 'cartao/ideia-2'  342x146  size[fill/hug]  layout=vertical gap=8 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #2412 FRAME 'autor'  308x28  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center
+        #2413 TEXT 'João Pereira · Areal'  155x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="João Pereira · Areal"
+        #2414 FRAME 'tag/Levada ao Board'  145x28  size[hug/hug]  layout=horizontal gap=4 pad[t6 r10 b6 l10] main=min cross=center  fill=#E4F7DF {cor/verde-suave}  radius={"radii": [14.0, 14.0, 14.0, 14.0], "smoothing": 0.0}
+          #2415 ICON ic_check_5.xml  16x16  tint=#0F5A00
+          #2417 TEXT 'Levada ao Board'  105x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#0F5A00 {cor/verde-escuro}  text="Levada ao Board"
+      #2418 TEXT 'Desafios reais dos bairros'  308x24  size[fill/hug]  font=Poppins Bold 18/24  color=#111111 {cor/texto}  text="Desafios reais dos bairros"
+      #2419 FRAME 'rodape'  308x44  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center
+        #2420 FRAME 'contagem'  78x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center
+          #2421 ICON ic_favorite_7.xml  18x18  tint=#FF0188
+          #2423 TEXT '31'  15x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="31"
+          #2424 ICON ic_chat_bubble_5.xml  18x18  tint=#4A4A57
+          #2426 TEXT '7'  9x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="7"
+        #2427 FRAME 'sp'  107x44  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+        #2428 FRAME 'btn/hospedar'  107x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r18 b0 l18] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2094 "E7 Hospedar ideia" [push]
+          #2429 TEXT 'Hospedar'  71x22  size[hug/hug]  font=Inter Semi Bold 15/22  color=#FFFFFF {cor/sobre-primaria}  text="Hospedar"
+    #2430 FRAME 'cartao/ideia-3'  342x162  size[fill/hug]  layout=vertical gap=8 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #2431 FRAME 'autor'  308x20  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center
+        #2432 TEXT 'Diego Ruas · Fragata'  150x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Diego Ruas · Fragata"
+        #2433 FRAME 'sp'  150x20  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+      #2434 TEXT 'Visitas de escolas ao Parque Tecnológico'  308x48  size[fill/hug]  font=Poppins Bold 18/24  color=#111111 {cor/texto}  text="Visitas de escolas ao Parque Tecnológico"
+      #2435 FRAME 'rodape'  308x44  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=min cross=center
+        #2436 FRAME 'contagem'  78x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center
+          #2437 ICON ic_favorite_7.xml  18x18  tint=#FF0188
+          #2439 TEXT '12'  15x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="12"
+          #2440 ICON ic_chat_bubble_5.xml  18x18  tint=#4A4A57
+          #2442 TEXT '3'  9x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="3"
+        #2443 FRAME 'sp'  18x44  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+        #2444 FRAME 'btn/ja-hospedada'  196x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r14 b0 l14] main=center cross=center  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+          #2445 ICON ic_verified_4.xml  18x18  tint=#4A4A57
+          #2447 TEXT 'Hospedada por Hut8'  141x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#4A4A57 {cor/suave}  text="Hospedada por Hut8"
+  #2092 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #2093 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

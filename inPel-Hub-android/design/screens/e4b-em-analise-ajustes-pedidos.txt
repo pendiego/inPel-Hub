@@ -1,0 +1,36 @@
+#3430 FRAME 'E4b Em análise · ajustes pedidos'  390x844  at(1350,3400)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #3431 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #3432 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #3433 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #3434 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #3435 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #3809 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=center  clip
+    #3810 FRAME 'selo'  72x72  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [36.0, 36.0, 36.0, 36.0], "smoothing": 0.0}
+      #3811 ICON ic_info_2.xml  36x36  tint=#8A4B00
+    #3813 TEXT 'Precisamos de ajustes'  342x76  size[fill/hug]  font=Poppins Bold 32/38  color=#111111 {cor/texto}  align=center  text="Precisamos de ajustes"
+    #3814 TEXT 'A equipe do inPel pediu ajustes no cadas'  342x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  align=center  text="A equipe do inPel pediu ajustes no cadastro. Corrija e envie de novo."
+    #3815 FRAME 'cartao/andamento'  342x226  size[fill/hug]  layout=vertical gap=14 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #3816 TEXT 'Andamento'  308x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Andamento"
+      #3817 FRAME 'etapa-1'  308x42  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #3818 ICON ic_check_circle_5.xml  24x24  tint=#0F5A00
+        #3820 FRAME 'textos'  272x42  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+          #3821 TEXT 'Dados recebidos'  272x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Dados recebidos"
+          #3822 TEXT 'Recebido hoje'  272x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Recebido hoje"
+      #3823 FRAME 'etapa-2'  308x42  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #3824 ICON ic_info_3.xml  24x24  tint=#8A4B00
+        #3826 FRAME 'textos'  272x42  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+          #3827 TEXT 'Equipe do inPel'  272x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Equipe do inPel"
+          #3828 TEXT 'Pediu ajustes'  272x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Pediu ajustes"
+      #3829 FRAME 'etapa-3'  308x42  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #3830 ICON ic_schedule_3.xml  24x24  tint=#6B6B78
+        #3832 FRAME 'textos'  272x42  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+          #3833 TEXT 'Parque Tecnológico'  272x22  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Parque Tecnológico"
+          #3834 TEXT 'Aguardando'  272x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Aguardando"
+    #3835 FRAME 'cartao/ajustes'  342x118  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi
+      #3836 TEXT 'O que ajustar'  308x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="O que ajustar"
+      #3837 TEXT 'O CNPJ não confere com o nome da organiz'  308x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  text="O CNPJ não confere com o nome da organização. Confira os 14 números."
+    #3838 FRAME 'sp'  342x16  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #3839 FRAME 'btn/corrigir'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 1919 "E2 Dados da organização" [push]
+      #3840 TEXT 'Corrigir dados'  112x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Corrigir dados"
+  #3468 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #3469 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

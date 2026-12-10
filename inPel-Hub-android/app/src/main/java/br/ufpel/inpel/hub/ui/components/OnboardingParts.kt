@@ -1,6 +1,7 @@
 package br.ufpel.inpel.hub.ui.components
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -9,12 +10,17 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -26,16 +32,21 @@ import br.ufpel.inpel.hub.ui.theme.inter
 
 fun TextStyle.centered() = copy(textAlign = TextAlign.Center)
 
-/** 56dp top bar with "Pular" at the end (00a-00c). */
+/** Top bar with an optional "Pular" action before "Entrar". */
 @Composable
-fun OnboardingSkipBar(onSkip: () -> Unit) {
+fun OnboardingEnterBar(onSkip: (() -> Unit)? = null, onEnter: () -> Unit) {
     Row(
         Modifier.fillMaxWidth().height(56.dp).padding(start = 16.dp, end = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.End,
     ) {
-        Box(Modifier.height(44.dp).noRippleClick(onSkip).padding(horizontal = 8.dp), contentAlignment = Alignment.Center) {
-            BasicText("Pular", style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.primaria), softWrap = false)
+        if (onSkip != null) {
+            Box(Modifier.height(44.dp).noRippleClick(onSkip).padding(horizontal = 8.dp), contentAlignment = Alignment.Center) {
+                BasicText("Pular", style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.suave), softWrap = false)
+            }
+        }
+        Box(Modifier.height(44.dp).noRippleClick(onEnter).padding(horizontal = 8.dp), contentAlignment = Alignment.Center) {
+            BasicText("Entrar", style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.primaria), softWrap = false)
         }
     }
 }
@@ -59,7 +70,7 @@ fun OnboardingFooter(page: Int, label: String, onClick: () -> Unit) {
             }
         }
         Box(
-            Modifier.fillMaxWidth().height(52.dp).clip(RoundedCornerShape(12.dp)).background(InpelColors.primaria).noRippleClick(onClick),
+            Modifier.pressableClick(onClick).fillMaxWidth().height(52.dp).clip(RoundedCornerShape(12.dp)).background(InpelColors.primaria),
             contentAlignment = Alignment.Center,
         ) {
             BasicText(label, style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.sobrePrimaria), softWrap = false)
@@ -67,21 +78,25 @@ fun OnboardingFooter(page: Int, label: String, onClick: () -> Unit) {
     }
 }
 
-/** 44dp pill chip. Selected: primary fill with check. Unselected: surface with 1.5dp border. */
+/** 44dp pill chip. Selected: primary fill with check. Unselected: surface with 1.5dp border and an empty ring in the check slot, so the width never changes. */
 @Composable
 fun OnboardingChip(label: String, selected: Boolean, onClick: () -> Unit) {
     val shape = RoundedCornerShape(22.dp)
     Row(
-        Modifier.height(44.dp)
+        Modifier.pressableClick(onClick).height(44.dp)
+            .semantics { role = Role.Checkbox; this.selected = selected }
             .clip(shape)
             .background(if (selected) InpelColors.primaria else InpelColors.superficie)
             .then(if (selected) Modifier else Modifier.strokeInside(1.5.dp, InpelColors.bordaControle, shape))
-            .noRippleClick(onClick)
-            .padding(start = if (selected) 10.dp else 13.dp, end = 13.dp),
+            .padding(start = 10.dp, end = 13.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
     ) {
-        if (selected) InpelIcon(R.drawable.ic_check, 18.dp, InpelColors.sobrePrimaria)
+        if (selected) {
+            InpelIcon(R.drawable.ic_check, 18.dp, InpelColors.sobrePrimaria)
+        } else {
+            Box(Modifier.size(18.dp).border(1.5.dp, InpelColors.bordaControle, CircleShape))
+        }
         BasicText(
             label,
             style = inter(15.sp, 20.sp, FontWeight.SemiBold, if (selected) InpelColors.sobrePrimaria else InpelColors.texto),

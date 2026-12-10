@@ -81,7 +81,7 @@ fun Modifier.bringIntoViewOnFocus(): Modifier {
 
 /** 56dp app bar: logo group, optional search, profile avatar (opens Profile). */
 @Composable
-fun AppBar(onProfile: (() -> Unit)?, showSearch: Boolean = true) {
+fun AppBar(onProfile: (() -> Unit)?, showSearch: Boolean = true, onSearch: () -> Unit = {}) {
     Row(
         Modifier.fillMaxWidth().height(56.dp).padding(start = 12.dp, end = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -103,7 +103,7 @@ fun AppBar(onProfile: (() -> Unit)?, showSearch: Boolean = true) {
         }
         Spacer(Modifier.weight(1f))
         if (showSearch) {
-            Box(Modifier.size(48.dp), contentAlignment = Alignment.Center) {
+            Box(Modifier.size(48.dp).noRippleClick(onSearch), contentAlignment = Alignment.Center) {
                 InpelIcon(R.drawable.ic_search, 24.dp, InpelColors.texto)
             }
         }

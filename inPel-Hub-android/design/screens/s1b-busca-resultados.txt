@@ -1,0 +1,40 @@
+#4134 FRAME 'S1b Busca · resultados'  390x844  at(1350,4500)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #4135 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #4136 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #4137 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #4138 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #4139 ICON ic_arrow_back.xml  24x24  tint=#111111
+  #4366 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #4367 FRAME 'campo-busca'  342x52  size[fill/fixed]  layout=horizontal gap=12 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/primaria}  stroke=#0000FE w2  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 4101 "S1 Busca" [smartAnimate]
+      #4368 ICON ic_search.xml  24x24  tint=#4A4A57
+      #4370 TEXT 'lab'  238x24  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="lab"
+      #4371 ICON ic_close.xml  20x20  tint=#4A4A57
+    #4373 TEXT 'Eventos (1)'  342x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Eventos (1)"
+    #4374 FRAME 'resultado/evento'  342x122  size[fill/hug]  layout=vertical gap=12 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi  ON onClick -> navigate 2558 "E9 Agenda · organizado por" [push]
+      #4375 FRAME 'evento'  308x88  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+        #4376 FRAME 'data'  60x76  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [8.0, 8.0, 8.0, 8.0], "smoothing": 0.0}
+          #4377 TEXT 'DEZ'  60x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  align=center  text="DEZ"
+          #4378 TEXT '12'  60x30  size[fill/hug]  font=Poppins Bold 26/30  color=#0000FE {cor/primaria}  align=center  text="12"
+          #4379 TEXT 'SÁB'  60x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  align=center  text="SÁB"
+        #4380 FRAME 'info'  236x88  size[fill/hug]  layout=vertical gap=4 pad[t0 r0 b0 l0] main=min cross=min
+          #4381 TEXT 'Laboratório aberto no Parque Tecnológico'  236x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+          #4382 FRAME 'anfitriao'  152x16  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=center
+            #4383 ICON ic_verified_2.xml  16x16  tint=#0000FE
+            #4385 TEXT 'Organizado por Hut8'  132x16  size[hug/hug]  font=Inter Semi Bold 13/16  color=#0000FE {cor/primaria}  text="Organizado por Hut8"
+          #4386 TEXT 'Parque Tecnológico · 10h às 12h'  236x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  text="Parque Tecnológico · 10h às 12h"
+    #4387 TEXT 'Ideias (1)'  342x24  size[fill/hug]  font=Poppins Bold 16/24  color=#111111 {cor/texto}  text="Ideias (1)"
+    #4388 FRAME 'resultado/ideia'  342x158  size[fill/hug]  layout=vertical gap=10 pad[t16 r16 b16 l16] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-cartao}  stroke=#E6E6EE w1  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}  effects=[{"type": "dropShadow", "color": {"r": 0.06666667, "g": 0.06666667, "b": 0.06666667, "a": 0.039215688}, "offset": [0.0, 1.0], "radius": 2.0, "spread": 0.0, "blend": "normal", "show_behind": false, "vi  ON onClick -> navigate 1049 "09 Ideia e comentários" [push]
+      #4389 FRAME 'cabecalho'  308x40  size[fill/hug]  layout=horizontal gap=10 pad[t0 r0 b0 l0] main=min cross=center
+        #4390 FRAME 'avatar'  40x40  layout=vertical gap=0 pad[t0 r0 b0 l0] main=center cross=center  fill=#FFF7CC {cor/amarelo-suave}  radius={"radii": [20.0, 20.0, 20.0, 20.0], "smoothing": 0.0}
+          #4391 TEXT 'MS'  40x20  size[fill/hug]  font=Inter Bold 14/20  color=#8A4B00 {cor/laranja-escuro}  align=center  text="MS"
+        #4392 FRAME 'autor'  258x36  size[fill/hug]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+          #4393 TEXT 'Maria Silva'  258x20  size[fill/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="Maria Silva"
+          #4394 TEXT 'Três Vendas · há 2 dias'  258x16  size[fill/hug]  font=Inter Regular 13/16  color=#4A4A57 {cor/suave}  text="Três Vendas · há 2 dias"
+      #4395 TEXT 'Laboratório aberto no Parque Tecnológico'  308x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+      #4396 FRAME 'contagem'  88x20  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center
+        #4397 ICON ic_favorite_7.xml  18x18  tint=#FF0188
+        #4399 TEXT '48'  19x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="48"
+        #4400 ICON ic_chat_bubble_5.xml  18x18  tint=#4A4A57
+        #4402 TEXT '12'  15x20  size[hug/hug]  font=Inter Semi Bold 14/20  color=#111111 {cor/texto}  text="12"
+  #4165 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #4166 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

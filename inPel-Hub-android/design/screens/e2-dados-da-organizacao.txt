@@ -1,0 +1,45 @@
+#1919 FRAME 'E2 Dados da organização'  390x844  at(450,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #1920 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #1921 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #1922 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #1923 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #1924 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #2262 TEXT 'titulo-topo'  262x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Cadastro da organização"
+  #4626 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=10 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #4627 FRAME 'passos'  342x32  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4628 TEXT 'Passo 1 de 4 · Dados'  342x20  size[fill/hug]  font=Inter Semi Bold 14/20  color=#0000FE {cor/primaria}  text="Passo 1 de 4 · Dados"
+      #4629 FRAME 'progresso'  342x4  size[fill/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=min
+        #4630 FRAME 'passo-1'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4631 FRAME 'passo-2'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4632 FRAME 'passo-3'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+        #4633 FRAME 'passo-4'  81x4  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#E6E6EE {cor/borda-cartao}  radius={"radii": [2.0, 2.0, 2.0, 2.0], "smoothing": 0.0}
+    #4634 TEXT 'Dados da organização'  342x34  size[fill/hug]  font=Poppins Bold 28/34  color=#111111 {cor/texto}  text="Dados da organização"
+    #4635 FRAME 'campo/Nome da organização'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4636 TEXT 'Nome da organização'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Nome da organização"
+      #4637 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #4638 TEXT 'Ex.: Hut8'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Ex.: Hut8"
+    #4639 FRAME 'campo/CNPJ'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  ON onClick -> navigate 3350 "E2b Dados · CNPJ inválido" [smartAnimate]
+      #4640 TEXT 'CNPJ'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="CNPJ"
+      #4641 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #4642 TEXT '00.000.000/0000-00'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="00.000.000/0000-00"
+    #4643 FRAME 'campo/E-mail institucional'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4644 TEXT 'E-mail institucional'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="E-mail institucional"
+      #4645 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #4646 TEXT 'nome@organizacao.com.br'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="nome@organizacao.com.br"
+    #4647 FRAME 'campo/Seu nome e cargo'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4648 TEXT 'Seu nome e cargo'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Seu nome e cargo"
+      #4649 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #4650 TEXT 'Ex.: Ana Souza, diretora'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="Ex.: Ana Souza, diretora"
+    #4651 FRAME 'campo/WhatsApp do responsá'  342x110  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #4652 TEXT 'WhatsApp do responsável'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="WhatsApp do responsável"
+      #4653 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #4654 TEXT '(53) 9 0000-0000'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#6B6B78 {cor/placeholder}  text="(53) 9 0000-0000"
+      #4655 TEXT 'Enviamos um código para confirmar.'  342x18  size[fill/hug]  font=Inter Regular 13/18  color=#4A4A57 {cor/suave}  text="Enviamos um código para confirmar."
+    #4656 FRAME 'aceite'  342x40  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+      #4657 FRAME 'caixa'  24x24  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [6.0, 6.0, 6.0, 6.0], "smoothing": 0.0}
+      #4658 TEXT 'Li e aceito os termos de uso e a polític'  306x40  size[fill/hug]  font=Inter Regular 14/20  color=#111111 {cor/texto}  text="Li e aceito os termos de uso e a política de privacidade."
+    #4659 FRAME 'sp'  342x10  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #4660 FRAME 'btn/continuar'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 1954 "E3 Vínculo com o inPel" [push]
+      #4661 TEXT 'Continuar'  77x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Continuar"
+  #1952 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #1953 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

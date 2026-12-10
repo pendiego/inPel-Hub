@@ -1,0 +1,43 @@
+#2094 FRAME 'E7 Hospedar ideia'  390x844  at(2700,2300)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #2095 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l24] main=min cross=center  clip
+    #2096 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+  #2097 FRAME 'topo'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=center  clip
+    #2098 FRAME 'btn/voltar'  48x48  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip  ON onClick -> back [push]
+      #2099 ICON ic_arrow_back.xml  24x24  tint=#111111
+    #2486 TEXT 'Hospedar ideia'  156x26  size[hug/hug]  font=Poppins Bold 20/26  color=#111111 {cor/texto}  text="Hospedar ideia"
+  #2449 FRAME 'conteudo'  390x720  size[fill/fill]  layout=vertical gap=16 pad[t0 r24 b16 l24] main=min cross=min  clip
+    #2450 FRAME 'ideia-origem'  342x86  size[fill/hug]  layout=horizontal gap=12 pad[t12 r16 b12 l16] main=min cross=center  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+      #2451 ICON ic_lightbulb_5.xml  20x20  tint=#0000FE
+      #2453 FRAME 'textos'  278x62  size[fill/hug]  layout=vertical gap=2 pad[t0 r0 b0 l0] main=min cross=min
+        #2454 TEXT 'Ideia de Maria Silva · Três Vendas'  278x16  size[fill/hug]  font=Inter Semi Bold 13/16  color=#4A4A57 {cor/suave}  text="Ideia de Maria Silva · Três Vendas"
+        #2455 TEXT 'Laboratório aberto no Parque Tecnológico'  278x44  size[fill/hug]  font=Inter Semi Bold 16/22  color=#111111 {cor/texto}  text="Laboratório aberto no Parque Tecnológico"
+    #2456 FRAME 'campo/Nome do evento'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #2457 TEXT 'Nome do evento'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Nome do evento"
+      #2458 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #2459 TEXT 'Laboratório aberto no Parque'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Laboratório aberto no Parque"
+    #2460 FRAME 'data-horario'  342x84  size[fill/hug]  layout=horizontal gap=12 pad[t0 r0 b0 l0] main=min cross=min
+      #2461 FRAME 'campo/Data'  165x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+        #2462 TEXT 'Data'  165x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Data"
+        #2463 FRAME 'campo'  165x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+          #2464 TEXT '12/12/2026'  130x24  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="12/12/2026"
+      #2465 FRAME 'campo/Horário'  165x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+        #2466 TEXT 'Horário'  165x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Horário"
+        #2467 FRAME 'campo'  165x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+          #2468 TEXT '10h às 12h'  130x24  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="10h às 12h"
+    #2469 FRAME 'campo/Local'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #2470 TEXT 'Local'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Local"
+      #2471 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #2472 TEXT 'Parque Tecnológico, sala 2'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="Parque Tecnológico, sala 2"
+    #2473 FRAME 'campo/Vagas (opcional)'  342x84  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min
+      #2474 TEXT 'Vagas (opcional)'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  text="Vagas (opcional)"
+      #2475 FRAME 'campo'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r16 b0 l16] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+        #2476 TEXT '40'  307x24  size[fill/hug]  font=Inter Regular 16/24  color=#111111 {cor/texto}  text="40"
+    #2477 FRAME 'aviso-privacidade'  342x94  size[fill/hug]  layout=horizontal gap=12 pad[t14 r16 b14 l16] main=min cross=min  fill=#E8E8FF {cor/primaria-suave}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}
+      #2478 ICON ic_lock.xml  20x20  tint=#0000FE
+      #2480 TEXT 'O evento é gratuito e aberto. Você vê só'  278x66  size[fill/hug]  font=Inter Medium 15/22  color=#111111 {cor/texto}  text="O evento é gratuito e aberto. Você vê só o total de pessoas, nunca os dados delas."
+    #2481 FRAME 'sp'  342x24  size[fill/fill]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min
+    #2482 FRAME 'btn/enviar-revisao'  342x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  ON onClick -> navigate 2129 "E8 Evento enviado" [push]
+      #2483 ICON ic_send_5.xml  20x20  tint=#FFFFFF
+      #2485 TEXT 'Enviar para revisão'  148x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Enviar para revisão"
+  #2127 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #2128 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

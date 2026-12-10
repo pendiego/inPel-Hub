@@ -1,63 +1,63 @@
-#1602 FRAME "00c Seu bairro e interesses"  390x844  at(900,1100)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {var:cor/fundo}  clip
-  #1609 FRAME "status-bar"  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
-    #1610 TEXT "9:41"  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="9:41"
-    #1611 FRAME "sp"  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #1612 FRAME "sistema"  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
+#1602 FRAME '00c Seu bairro e interesses'  390x844  at(900,1100)  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#F7F7FB {cor/fundo}  clip
+  #1609 FRAME 'status-bar'  390x44  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r24 b0 l28] main=min cross=center  clip
+    #1610 TEXT '9:41'  31x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="9:41"
+    #1611 FRAME 'sp'  245x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #1612 FRAME 'sistema'  62x18  size[hug/hug]  layout=horizontal gap=4 pad[t0 r0 b0 l0] main=min cross=min  clip
       #1613 ICON ic_signal_cellular_alt.xml  18x18  tint=#111111
       #1615 ICON ic_wifi.xml  18x18  tint=#111111
       #1617 ICON ic_battery_full.xml  18x18  tint=#111111
-  #1619 FRAME "topo-onb"  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r8 b0 l16] main=min cross=center  clip
-    #1620 FRAME "sp"  310x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
-    #1621 FRAME "btn/pular"  56x44  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r8 b0 l8] main=min cross=center  clip  ON onClick -> navigate 6 "01 Agenda aberta" [dissolve ]
-      #1622 TEXT "Pular"  40x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {var:cor/primaria}  text="Pular"
-  #1623 FRAME "conteudo"  390x632  size[fill/fill]  layout=vertical gap=24 pad[t0 r24 b0 l24] main=min cross=min  clip
-    #1624 FRAME "titulo"  342x88  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
-      #1625 TEXT "Personalize (opcional)"  342x32  size[fill/hug]  font=Poppins Bold 28/32  ls={'unit': 'percent', 'value': -1.0}  color=#111111 {var:cor/texto}  align=center  autoresize=height  text="Personalize (opcional)"
-      #1626 TEXT "Mostramos primeiro o que acontece perto de você."  342x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {var:cor/suave}  align=center  autoresize=height  text="Mostramos primeiro o que acontece perto de você."
-    #1627 FRAME "bairro"  342x182  size[fill/hug]  layout=vertical gap=10 pad[t0 r0 b0 l0] main=center cross=center  clip
-      #1628 TEXT "Seu bairro"  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {var:cor/texto}  align=center  autoresize=height  text="Seu bairro"
-      #1629 FRAME "lista-bairros"  342x148  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=center cross=min WRAP crossgap=8  clip
-        #1630 FRAME "chip/Centro"  79x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1631 TEXT "Centro"  50x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Centro"
-        #1632 FRAME "chip/Fragata"  102x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l10] main=min cross=center  fill=#0000FE {var:cor/primaria}  radius=22  clip
+  #1619 FRAME 'topo-onb'  390x56  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r8 b0 l16] main=min cross=center  clip
+    #1620 FRAME 'sp'  303x1  size[fill/fixed]  layout=vertical gap=0 pad[t0 r0 b0 l0] main=min cross=min  clip
+    #3726 FRAME 'btn/entrar'  63x44  size[hug/fixed]  layout=horizontal gap=0 pad[t0 r8 b0 l8] main=center cross=center  clip  ON onClick -> navigate 3014 "00f Entrar" [push]
+      #3727 TEXT 'Entrar'  47x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#0000FE {cor/primaria}  text="Entrar"
+  #1623 FRAME 'conteudo'  390x632  size[fill/fill]  layout=vertical gap=24 pad[t0 r24 b0 l24] main=min cross=min  clip
+    #1624 FRAME 'titulo'  342x88  size[fill/hug]  layout=vertical gap=8 pad[t0 r0 b0 l0] main=min cross=min  clip
+      #1625 TEXT 'Personalize'  342x32  size[fill/hug]  font=Poppins Bold 28/32 ls=-1percent  color=#111111 {cor/texto}  align=center  text="Personalize"
+      #1626 TEXT 'Mostramos primeiro o que acontece perto de você.'  342x48  size[fill/hug]  font=Inter Regular 16/24  color=#4A4A57 {cor/suave}  align=center  text="Mostramos primeiro o que acontece perto de você."
+    #1627 FRAME 'bairro'  342x182  size[fill/hug]  layout=vertical gap=10 pad[t0 r0 b0 l0] main=center cross=center  clip
+      #1628 TEXT 'Seu bairro'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  align=center  text="Seu bairro"
+      #1629 FRAME 'lista-bairros'  342x148  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=center cross=min wrap  clip
+        #1630 FRAME 'chip/Centro'  79x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1631 TEXT 'Centro'  50x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Centro"
+        #1632 FRAME 'chip/Fragata'  102x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l10] main=min cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
           #1633 ICON ic_check.xml  18x18  tint=#FFFFFF
-          #1635 TEXT "Fragata"  55x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#FFFFFF {var:cor/sobre-primaria}  text="Fragata"
-        #1636 FRAME "chip/Três Vendas"  119x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1637 TEXT "Três Vendas"  90x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Três Vendas"
-        #1638 FRAME "chip/Areal"  68x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1639 TEXT "Areal"  39x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Areal"
-        #1640 FRAME "chip/Laranjal"  87x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1641 TEXT "Laranjal"  58x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Laranjal"
-        #1642 FRAME "chip/Porto"  69x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1643 TEXT "Porto"  40x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Porto"
-        #1644 FRAME "chip/São Gonçalo"  121x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1645 TEXT "São Gonçalo"  92x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="São Gonçalo"
-        #1646 FRAME "chip/Barragem"  100x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1647 TEXT "Barragem"  71x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Barragem"
-    #1648 FRAME "interesses"  342x182  size[fill/hug]  layout=vertical gap=10 pad[t0 r0 b0 l0] main=center cross=center  clip
-      #1649 TEXT "O que te interessa?"  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {var:cor/texto}  align=center  autoresize=height  text="O que te interessa?"
-      #1650 FRAME "lista-interesses"  342x148  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=center cross=center WRAP crossgap=8  clip
-        #1651 FRAME "chip/Tecnologia"  127x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l10] main=min cross=center  fill=#0000FE {var:cor/primaria}  radius=22  clip
+          #1635 TEXT 'Fragata'  55x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#FFFFFF {cor/sobre-primaria}  text="Fragata"
+        #1636 FRAME 'chip/Três Vendas'  119x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1637 TEXT 'Três Vendas'  90x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Três Vendas"
+        #1638 FRAME 'chip/Areal'  68x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1639 TEXT 'Areal'  39x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Areal"
+        #1640 FRAME 'chip/Laranjal'  87x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1641 TEXT 'Laranjal'  58x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Laranjal"
+        #1642 FRAME 'chip/Porto'  69x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1643 TEXT 'Porto'  40x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Porto"
+        #1644 FRAME 'chip/São Gonçalo'  121x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1645 TEXT 'São Gonçalo'  92x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="São Gonçalo"
+        #1646 FRAME 'chip/Barragem'  100x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1647 TEXT 'Barragem'  71x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Barragem"
+    #1648 FRAME 'interesses'  342x182  size[fill/hug]  layout=vertical gap=10 pad[t0 r0 b0 l0] main=center cross=center  clip
+      #1649 TEXT 'O que te interessa?'  342x24  size[fill/hug]  font=Inter Semi Bold 16/24  color=#111111 {cor/texto}  align=center  text="O que te interessa?"
+      #1650 FRAME 'lista-interesses'  342x148  size[fill/hug]  layout=horizontal gap=8 pad[t0 r0 b0 l0] main=center cross=center wrap  clip
+        #1651 FRAME 'chip/Tecnologia'  127x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l10] main=min cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
           #1652 ICON ic_check.xml  18x18  tint=#FFFFFF
-          #1654 TEXT "Tecnologia"  80x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#FFFFFF {var:cor/sobre-primaria}  text="Tecnologia"
-        #1655 FRAME "chip/Empreender"  118x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1656 TEXT "Empreender"  89x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Empreender"
-        #1657 FRAME "chip/Educação"  101x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1658 TEXT "Educação"  72x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Educação"
-        #1659 FRAME "chip/Acessibilidade"  154x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l10] main=min cross=center  fill=#0000FE {var:cor/primaria}  radius=22  clip
+          #1654 TEXT 'Tecnologia'  80x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#FFFFFF {cor/sobre-primaria}  text="Tecnologia"
+        #1655 FRAME 'chip/Empreender'  118x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1656 TEXT 'Empreender'  89x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Empreender"
+        #1657 FRAME 'chip/Educação'  101x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1658 TEXT 'Educação'  72x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Educação"
+        #1659 FRAME 'chip/Acessibilidade'  154x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l10] main=min cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
           #1660 ICON ic_check.xml  18x18  tint=#FFFFFF
-          #1662 TEXT "Acessibilidade"  107x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#FFFFFF {var:cor/sobre-primaria}  text="Acessibilidade"
-        #1663 FRAME "chip/Meio ambiente"  137x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1664 TEXT "Meio ambiente"  108x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Meio ambiente"
-        #1665 FRAME "chip/Cultura"  83x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {var:cor/superficie}  stroke=#70707F {var:cor/borda-controle} w1.5 inside  radius=22  clip
-          #1666 TEXT "Cultura"  54x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {var:cor/texto}  text="Cultura"
-    #1667 TEXT "Você pode mudar isso depois no seu perfil."  342x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {var:cor/suave}  align=center  autoresize=height  text="Você pode mudar isso depois no seu perfil."
-  #1668 FRAME "rodape-onb"  390x88  size[fill/hug]  layout=vertical gap=20 pad[t0 r16 b8 l16] main=min cross=center  clip
-    #1669 FRAME "paginas"  52x8  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center  clip
-      #1670 FRAME "d0"  8x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#70707F {var:cor/borda-controle}  radius=4  clip
-      #1671 FRAME "d1"  8x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#70707F {var:cor/borda-controle}  radius=4  clip
-      #1672 FRAME "d2"  24x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {var:cor/primaria}  radius=4  clip
-    #1673 FRAME "btn/ver-agenda-onb"  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {var:cor/primaria}  radius=12  clip  ON onClick -> navigate 1801 "00d Criar conta (opcional)" [push left]
-      #1674 TEXT "Ver a agenda"  77x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {var:cor/sobre-primaria}  text="Continuar"
-  #1675 FRAME "home-indicator"  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
-    #1676 FRAME "barra"  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {var:cor/texto}  radius=3  clip
+          #1662 TEXT 'Acessibilidade'  107x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#FFFFFF {cor/sobre-primaria}  text="Acessibilidade"
+        #1663 FRAME 'chip/Meio ambiente'  137x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1664 TEXT 'Meio ambiente'  108x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Meio ambiente"
+        #1665 FRAME 'chip/Cultura'  83x44  size[hug/fixed]  layout=horizontal gap=6 pad[t0 r13 b0 l13] main=min cross=center  fill=#FFFFFF {cor/superficie,cor/borda-controle}  stroke=#70707F w1.5  radius={"radii": [22.0, 22.0, 22.0, 22.0], "smoothing": 0.0}  clip
+          #1666 TEXT 'Cultura'  54x20  size[hug/hug]  font=Inter Semi Bold 15/20  color=#111111 {cor/texto}  text="Cultura"
+    #1667 TEXT 'Você pode mudar isso depois no seu perfil.'  342x20  size[fill/hug]  font=Inter Regular 14/20  color=#4A4A57 {cor/suave}  align=center  text="Você pode mudar isso depois no seu perfil."
+  #1668 FRAME 'rodape-onb'  390x88  size[fill/hug]  layout=vertical gap=20 pad[t0 r16 b8 l16] main=min cross=center  clip
+    #1669 FRAME 'paginas'  52x8  size[hug/hug]  layout=horizontal gap=6 pad[t0 r0 b0 l0] main=min cross=center  clip
+      #1670 FRAME 'd0'  8x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#70707F {cor/borda-controle}  radius={"radii": [4.0, 4.0, 4.0, 4.0], "smoothing": 0.0}  clip
+      #1671 FRAME 'd1'  8x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#70707F {cor/borda-controle}  radius={"radii": [4.0, 4.0, 4.0, 4.0], "smoothing": 0.0}  clip
+      #1672 FRAME 'd2'  24x8  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#0000FE {cor/primaria}  radius={"radii": [4.0, 4.0, 4.0, 4.0], "smoothing": 0.0}  clip
+    #1673 FRAME 'btn/ver-agenda-onb'  358x52  size[fill/fixed]  layout=horizontal gap=8 pad[t0 r20 b0 l20] main=center cross=center  fill=#0000FE {cor/primaria}  radius={"radii": [12.0, 12.0, 12.0, 12.0], "smoothing": 0.0}  clip  ON onClick -> navigate 1801 "00d Criar conta" [push]
+      #1674 TEXT 'Continuar'  77x24  size[hug/hug]  font=Inter Semi Bold 16/24  color=#FFFFFF {cor/sobre-primaria}  text="Continuar"
+  #1675 FRAME 'home-indicator'  390x24  size[fill/fixed]  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=center cross=center  clip
+    #1676 FRAME 'barra'  134x5  layout=horizontal gap=0 pad[t0 r0 b0 l0] main=min cross=min  fill=#111111 {cor/texto}  radius={"radii": [3.0, 3.0, 3.0, 3.0], "smoothing": 0.0}  clip

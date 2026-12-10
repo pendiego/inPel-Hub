@@ -1,12 +1,17 @@
 package br.ufpel.inpel.hub.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.background
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
@@ -14,8 +19,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
@@ -28,40 +31,62 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import br.ufpel.inpel.hub.R
+import br.ufpel.inpel.hub.nav.AGENDA_TODAY
+import br.ufpel.inpel.hub.nav.AgendaEvent
 import br.ufpel.inpel.hub.nav.AppState
+import br.ufpel.inpel.hub.nav.EventStatus
 import br.ufpel.inpel.hub.nav.Screen
 import br.ufpel.inpel.hub.nav.Transition
-import br.ufpel.inpel.hub.ui.components.ActionButton
+import br.ufpel.inpel.hub.nav.isThisWeek
+import br.ufpel.inpel.hub.ui.components.AgendaCompactCard
+import br.ufpel.inpel.hub.ui.components.AgendaHeroCard
+import br.ufpel.inpel.hub.ui.components.AgendaToast
 import br.ufpel.inpel.hub.ui.components.AppBar
-import br.ufpel.inpel.hub.ui.components.CardContainer
-import br.ufpel.inpel.hub.ui.components.DateBadge
+import br.ufpel.inpel.hub.ui.components.EaseOutStrong
 import br.ufpel.inpel.hub.ui.components.FilterChip
-import br.ufpel.inpel.hub.ui.components.InpelIcon
-import br.ufpel.inpel.hub.ui.components.MetaRow
 import br.ufpel.inpel.hub.ui.components.StatusBarSpacer
 import br.ufpel.inpel.hub.ui.components.Tab
 import br.ufpel.inpel.hub.ui.components.TabBar
 import br.ufpel.inpel.hub.ui.components.TagPill
-import br.ufpel.inpel.hub.ui.components.cardShadow
+import br.ufpel.inpel.hub.ui.components.cardSurface
 import br.ufpel.inpel.hub.ui.components.noRippleClick
 import br.ufpel.inpel.hub.ui.theme.InpelColors
 import br.ufpel.inpel.hub.ui.theme.inter
 import br.ufpel.inpel.hub.ui.theme.poppins
 
-/** Agenda 01 / 02: [AppState.goingCard1] swaps the card 1 button, attendance and the toast. */
+private const val CENTRO = "Centro"
+
+private enum class AgendaFilter(val label: String) {
+    Todos("Todos"),
+    Semana("Esta semana"),
+    PertoDeMim("Perto de mim");
+
+    fun accepts(event: AgendaEvent, bairro: String): Boolean = when (this) {
+        Todos -> true
+        Semana -> event.isThisWeek()
+        PertoDeMim -> event.bairro == bairro || event.bairro == CENTRO
+    }
+}
+
 @Composable
 fun AgendaScreen(state: AppState) {
+    val agenda = state.agenda
+    var filter by remember { mutableStateOf(AgendaFilter.Todos) }
+    val focused = agenda.focusId?.let(agenda::byId)
+    val listed = if (focused != null) listOf(focused) else agenda.published.filter { filter.accepts(it, state.bairro) }
     val bottomInset = maxOf(24.dp, WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding())
     Box(Modifier.fillMaxSize().background(InpelColors.fundo)) {
         Column(Modifier.fillMaxSize()) {
             StatusBarSpacer()
-            AppBar(onProfile = { state.navigate(Screen.Profile) })
+            AppBar(
+                onProfile = { state.navigate(Screen.Profile) },
+                onSearch = { state.navigate(Screen.Search) },
+            )
             Column(
                 Modifier
                     .weight(1f)
@@ -72,43 +97,34 @@ fun AgendaScreen(state: AppState) {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     BasicText("Agenda aberta", style = poppins(28.sp, 32.sp, InpelColors.texto, (-0.01).em))
                     BasicText(
-                        "Eventos de inovação abertos a qualquer pessoa. Gratuitos e sem cadastro.",
+                        "Eventos de inovação abertos a qualquer pessoa. Gratuitos. Para participar, entre com sua conta.",
                         style = inter(16.sp, 24.sp, FontWeight.Normal, InpelColors.suave),
                     )
                 }
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    var filter by remember { mutableStateOf("Todos") }
-                    for (label in listOf("Todos", "Esta semana", "Perto de mim")) {
-                        FilterChip(label, filter == label) { filter = label }
+                if (focused != null) {
+                    FocusBanner(onShowAll = { agenda.focusId = null })
+                } else {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        FilterRow(filter) { filter = it }
+                        if (filter == AgendaFilter.PertoDeMim) {
+                            BasicText(
+                                "Mostra os eventos do seu bairro, ${state.bairro}, e os do Centro.",
+                                style = inter(14.sp, 20.sp, FontWeight.Normal, InpelColors.suave),
+                            )
+                        }
                     }
                 }
-                EventCard(
-                    day = "10",
-                    weekday = "QUI",
-                    tagLabel = "Encontro",
-                    tagIcon = R.drawable.ic_groups,
-                    tagFill = InpelColors.laranjaSuave,
-                    title = "Café com inovação:\no que é o inPel?",
-                    place = "Mercado Público, Centro",
-                    time = "19h às 21h",
-                    attendees = if (state.goingCard1) "24 pessoas vão" else "23 pessoas vão",
-                ) {
-                    GoingButtons(state.goingCard1, { state.goingCard1 = it }) { state.navigate(Screen.Invite) }
+                if (listed.isEmpty()) {
+                    EmptyCard(
+                        filter = filter,
+                        bairro = state.bairro,
+                        onShowAll = { filter = AgendaFilter.Todos },
+                        onChangeBairro = { state.navigate(Screen.EditPreferences) },
+                    )
                 }
-                var goingCard2 by remember { mutableStateOf(false) }
-                EventCard(
-                    day = "13",
-                    weekday = "SÁB",
-                    tagLabel = "Oficina",
-                    tagIcon = R.drawable.ic_handyman,
-                    tagFill = InpelColors.rosaSuave,
-                    title = "Ideias para um bairro\nmais acessível",
-                    place = "Centro comunitário, Três Vendas",
-                    time = "9h às 12h",
-                    attendees = if (goingCard2) "12 pessoas vão" else "11 pessoas vão",
-                ) {
-                    GoingButtons(goingCard2, { goingCard2 = it }) { state.navigate(Screen.Invite) }
-                }
+                val hero = focused ?: listed.firstOrNull { it.date >= AGENDA_TODAY }
+                hero?.let { AgendaItem(state, it, hero = true) }
+                listed.filter { it != hero }.forEach { AgendaItem(state, it, hero = false) }
             }
             TabBar(selected = Tab.Agenda) { tab ->
                 when (tab) {
@@ -119,98 +135,113 @@ fun AgendaScreen(state: AppState) {
             }
         }
         AnimatedVisibility(
-            visible = state.goingCard1,
+            visible = agenda.showToast,
+            enter = slideInVertically(tween(220, easing = EaseOutStrong)) { it } + fadeIn(tween(160, easing = EaseOutStrong)),
+            exit = slideOutVertically(tween(180, easing = EaseOutStrong)) { it } + fadeOut(tween(120)),
             modifier = Modifier
                 .align(Alignment.BottomCenter)
                 .padding(start = 16.dp, end = 16.dp, bottom = bottomInset + 88.dp),
         ) {
-            WarningToast(onUndo = { state.goingCard1 = false })
+            AgendaToast(onUndo = agenda::undoLastGoing)
         }
     }
 }
 
 @Composable
-private fun RowScope.GoingButtons(going: Boolean, setGoing: (Boolean) -> Unit, onInvite: () -> Unit) {
-    if (going) {
-        ActionButton(
-            "Você vai", R.drawable.ic_check_circle,
-            InpelColors.verdeSuave, InpelColors.verdeEscuro,
-            Modifier.width(132.dp),
-            onClick = { setGoing(false) },
-        )
-    } else {
-        ActionButton(
-            "Quero ir", R.drawable.ic_check_2,
-            InpelColors.primaria, InpelColors.sobrePrimaria,
-            Modifier.width(132.dp),
-            onClick = { setGoing(true) },
-        )
-    }
-    // 02: once going, inviting becomes the primary action (filled); 01: outlined.
-    ActionButton(
-        "Convidar alguém", R.drawable.ic_person_add,
-        if (going) InpelColors.primaria else InpelColors.superficie,
-        if (going) InpelColors.sobrePrimaria else InpelColors.primaria,
-        Modifier.weight(1f),
-        border = if (going) null else InpelColors.primaria,
-        hPad = 20.dp,
-        onClick = onInvite,
-    )
-}
-
-@Composable
-private fun EventCard(
-    day: String,
-    weekday: String,
-    tagLabel: String,
-    tagIcon: Int,
-    tagFill: Color,
-    title: String,
-    place: String,
-    time: String,
-    attendees: String,
-    actions: @Composable RowScope.() -> Unit,
-) {
-    CardContainer {
-        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            DateBadge("DEZ", day, weekday)
-            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                TagPill(tagLabel, tagIcon, tagFill)
-                BasicText(title, style = poppins(20.sp, 26.sp, InpelColors.texto))
-            }
+private fun FilterRow(selected: AgendaFilter, onSelect: (AgendaFilter) -> Unit) {
+    Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        AgendaFilter.entries.forEach { option ->
+            FilterChip(option.label, selected == option) { onSelect(option) }
         }
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            MetaRow(R.drawable.ic_location_on, place)
-            MetaRow(R.drawable.ic_schedule, time)
-            MetaRow(R.drawable.ic_group, attendees)
-        }
-        Row(horizontalArrangement = Arrangement.spacedBy(12.dp), content = actions)
     }
 }
 
-/** Toast shown on Agenda 02 after "Quero ir". Undo returns to 01. */
+/** Shown when the agenda is focused on one event (search result, org preview, invite landing). */
 @Composable
-private fun WarningToast(onUndo: () -> Unit) {
-    val shape = RoundedCornerShape(12.dp)
+private fun FocusBanner(onShowAll: () -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
-            .height(52.dp)
-            .cardShadow(shape)
-            .clip(shape)
-            .background(InpelColors.texto)
-            .padding(start = 16.dp, end = 8.dp),
+            .clip(RoundedCornerShape(12.dp))
+            .background(InpelColors.primariaSuave)
+            .padding(start = 16.dp, end = 4.dp),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(10.dp),
     ) {
-        InpelIcon(R.drawable.ic_check_2, 20.dp, InpelColors.verde)
         BasicText(
-            "Você está na lista.",
+            "Mostrando 1 evento · ",
             modifier = Modifier.weight(1f),
-            style = inter(15.sp, 20.sp, FontWeight.Medium, InpelColors.sobrePrimaria),
+            style = inter(15.sp, 22.sp, FontWeight.Medium, InpelColors.texto),
         )
-        Box(Modifier.size(82.dp, 44.dp).noRippleClick(onUndo), contentAlignment = Alignment.Center) {
-            BasicText("Desfazer", style = inter(15.sp, 20.sp, FontWeight.Bold, InpelColors.amarelo))
+        Box(Modifier.height(48.dp).noRippleClick(onShowAll), contentAlignment = Alignment.Center) {
+            BasicText(
+                "Ver toda a agenda",
+                style = inter(15.sp, 22.sp, FontWeight.SemiBold, InpelColors.primaria),
+                softWrap = false,
+            )
+        }
+    }
+}
+
+@Composable
+private fun EmptyCard(filter: AgendaFilter, bairro: String, onShowAll: () -> Unit, onChangeBairro: () -> Unit) {
+    val (title, body) = when (filter) {
+        AgendaFilter.Todos -> "Nenhum evento aberto por enquanto." to
+            "Os próximos eventos aparecem aqui quando forem publicados."
+        AgendaFilter.Semana -> "Nenhum evento nos próximos 7 dias." to
+            "Veja todos os eventos para ver o que vem depois."
+        AgendaFilter.PertoDeMim -> "Nenhum evento em $bairro ou no Centro." to
+            "Mude seu bairro para ver os eventos de outro lugar."
+    }
+    Column(
+        Modifier.fillMaxWidth().cardSurface().padding(16.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        BasicText(title, style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.texto))
+        BasicText(body, style = inter(15.sp, 22.sp, FontWeight.Normal, InpelColors.suave))
+        when (filter) {
+            AgendaFilter.Todos -> Unit
+            AgendaFilter.Semana -> EmptyAction("Ver todos os eventos", onShowAll)
+            AgendaFilter.PertoDeMim -> EmptyAction("Mudar meu bairro", onChangeBairro)
+        }
+    }
+}
+
+@Composable
+private fun EmptyAction(label: String, onClick: () -> Unit) {
+    Row(
+        Modifier.noRippleClick(onClick).height(44.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        BasicText(label, style = inter(16.sp, 24.sp, FontWeight.SemiBold, InpelColors.primaria), softWrap = false)
+    }
+}
+
+@Composable
+private fun AgendaItem(state: AppState, event: AgendaEvent, hero: Boolean) {
+    val agenda = state.agenda
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        if (event.status == EventStatus.EmRevisao) {
+            TagPill("Prévia · em revisão", R.drawable.ic_hourglass_top, InpelColors.amareloSuave)
+        }
+        if (hero) {
+            AgendaHeroCard(
+                event = event,
+                attendees = agenda.attendees(event),
+                going = agenda.isGoing(event),
+                onGoingChange = { agenda.setGoing(event, it) },
+                onInvite = {
+                    agenda.invite = event
+                    state.navigate(Screen.Invite)
+                },
+                onHost = { state.navigate(Screen.OrgProfile) },
+                onOpen = { state.openEvent(event.id) },
+            )
+        } else {
+            AgendaCompactCard(
+                event = event,
+                onHost = { state.navigate(Screen.OrgProfile) },
+                onOpen = { state.openEvent(event.id) },
+            )
         }
     }
 }
