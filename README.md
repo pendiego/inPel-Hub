@@ -51,7 +51,7 @@ Foram avaliadas **sete alternativas** contra **oito critérios**. Três formam a
 | Alternativa | O que o app faz |
 |---|---|
 | **B** · App ou canal aberto | Agenda e resultados visíveis para qualquer pessoa |
-| **G** · Convites e eventos abertos | Cada pessoa convida quem é de fora, por WhatsApp, link ou QR code |
+| **G** · Convites e eventos abertos | Cada pessoa convida quem é de fora, por WhatsApp ou compartilhando o convite |
 | **D** · Escuta e devolutiva | Ouvir moradores e devolver o que cada encontro gerou |
 
 Na matriz de decisão, **D e G somaram 11 de 16 pontos** e **B somou 10**.
@@ -68,7 +68,9 @@ Entrada gratuita, sem barreira. A conta serve para confirmar presença e guardar
 
 ### 2. A agenda aberta leva do convite ao resultado
 
-Filtros por semana e por bairro, confirmação de presença com um toque, convite pronto para o WhatsApp (com link e QR code) e a devolutiva de cada encontro.
+Filtros por semana e por bairro, confirmação de presença com um toque, convite pronto para enviar no WhatsApp, copiar ou compartilhar, e a devolutiva de cada encontro.
+
+> O link do convite (`inpelhub.app/...`) é de exemplo e o **QR code é apenas visual** no protótipo: ele não gera um código real.
 
 <p align="center"><img src="docs/img/agenda.png" alt="Agenda aberta, você vai, convidar, convite recebido e resultados"></p>
 
